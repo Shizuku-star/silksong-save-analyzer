@@ -11,6 +11,7 @@
     lastFileSize: null,
     analysis: null,
     activeTab: localStorage.getItem("szg_tab") || "overview",
+    theme: localStorage.getItem("szg_theme") || "light",
     spoilerMode: localStorage.getItem("szg_spoiler") || "concise",
     autoWatch: true,
     catOnlyMissingZones: false,
@@ -49,6 +50,13 @@
     els.toast.classList.remove("hidden");
     clearTimeout(toastTimer);
     toastTimer = setTimeout(() => els.toast.classList.add("hidden"), 2800);
+  }
+
+  function applyTheme() {
+    document.documentElement.setAttribute("data-theme", state.theme);
+    document.querySelectorAll("[data-theme-choice]").forEach((btn) => {
+      btn.classList.toggle("active", btn.dataset.themeChoice === state.theme);
+    });
   }
 
   function updateSpoilerButtons() {
@@ -258,6 +266,14 @@
   }
 
   function bindEvents() {
+    document.querySelectorAll("[data-theme-choice]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        state.theme = btn.dataset.themeChoice;
+        localStorage.setItem("szg_theme", state.theme);
+        applyTheme();
+      });
+    });
+
     els.btnModeConcise.addEventListener("click", () => {
       state.spoilerMode = "concise";
       localStorage.setItem("szg_spoiler", "concise");
@@ -378,6 +394,7 @@
   }
 
   async function init() {
+    applyTheme();
     updateSpoilerButtons();
     bindEvents();
     try {

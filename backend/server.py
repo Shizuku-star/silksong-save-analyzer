@@ -25,10 +25,17 @@ from backend.save_reader import (
     read_and_decode_save,
 )
 
+class NoCacheStaticFiles(StaticFiles):
+    async def get_response(self, path: str, scope):
+        resp = await super().get_response(path, scope)
+        resp.headers["Cache-Control"] = "no-cache"
+        return resp
+
+
 app = FastAPI(title="空洞骑士：丝之歌 存档分析器", version="1.0.0")
 analyzer = SaveAnalyzer(DATA_PATH)
 
-app.mount("/static", StaticFiles(directory=str(WEB_DIR)), name="static")
+app.mount("/static", NoCacheStaticFiles(directory=str(WEB_DIR)), name="static")
 
 
 @app.get("/")

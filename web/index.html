@@ -4,8 +4,8 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>空洞骑士：丝之歌 · 本地存档全材料统计与补漏分析器</title>
-  <link rel="stylesheet" href="/static/styles.css" />
-  <link rel="stylesheet" href="/static/styles-panels.css" />
+  <link rel="stylesheet" href="/static/styles.css?v=2" />
+  <link rel="stylesheet" href="/static/styles-panels.css?v=2" />
 </head>
 <body>
   <div id="dropOverlay" class="drop-overlay hidden" aria-hidden="true">
@@ -24,10 +24,10 @@
       <div class="brand">
         <div class="brand-sigil" aria-hidden="true">
           <svg viewBox="0 0 36 36" width="30" height="30" fill="none">
-            <path d="M18 3C13.5 10.5 10 17 11.5 25.5C12.8 30.8 15.3 33 18 33C20.7 33 23.2 30.8 24.5 25.5C26 17 22.5 10.5 18 3Z" stroke="#e44d5e" stroke-width="1.8" fill="rgba(228,77,94,0.14)"/>
-            <path d="M18 6V12" stroke="#d9b26f" stroke-width="1.5" stroke-linecap="round"/>
-            <circle cx="15" cy="20" r="1.5" fill="#f1eadf"/>
-            <circle cx="21" cy="20" r="1.5" fill="#f1eadf"/>
+            <path d="M18 3C13.5 10.5 10 17 11.5 25.5C12.8 30.8 15.3 33 18 33C20.7 33 23.2 30.8 24.5 25.5C26 17 22.5 10.5 18 3Z" stroke="#c83349" stroke-width="1.8" fill="rgba(200,51,73,0.14)"/>
+            <path d="M18 6V12" stroke="#b58124" stroke-width="1.5" stroke-linecap="round"/>
+            <circle cx="15" cy="20" r="1.5" fill="currentColor"/>
+            <circle cx="21" cy="20" r="1.5" fill="currentColor"/>
           </svg>
         </div>
         <div>
@@ -40,6 +40,12 @@
       </div>
 
       <div class="topbar-controls">
+        <div class="theme-switch" role="group" aria-label="界面主题切换">
+          <button class="theme-btn active" type="button" data-theme-choice="light" title="温暖米白羊皮纸风格（明亮护眼）">☀ 浅色</button>
+          <button class="theme-btn" type="button" data-theme-choice="dusk" title="柔和紫灰暮色风格（适中不刺眼）">🌆 暮色</button>
+          <button class="theme-btn" type="button" data-theme-choice="dark" title="经典暗夜深色风格">🌙 暗夜</button>
+        </div>
+
         <div class="spoiler-switch" role="group" aria-label="防剧透模式切换">
           <button id="btnModeConcise" class="seg-btn active" type="button" title="仅显示中文区域、漏拿数与来源类型，不剧透具体房间/商店/任务名">🛡 简洁模式</button>
           <button id="btnModeDetail" class="seg-btn" type="button" title="展开每个漏拿点位的具体房间名、商店名或任务名">🔍 详细排查</button>
@@ -84,9 +90,9 @@
     </footer>
   </div>
 
-  <script src="/static/render-overview.js"></script>
-  <script src="/static/render-category.js"></script>
-  <script src="/static/render-sweep.js"></script>
-  <script src="/static/app.js"></script>
+  <script src="/static/render-overview.js?v=2"></script>
+  <script src="/static/render-category.js?v=2"></script>
+  <script src="/static/render-sweep.js?v=2"></script>
+  <script src="/static/app.js?v=2"></script>
 </body>
 </html>
