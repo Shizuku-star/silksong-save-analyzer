@@ -73,11 +73,15 @@ window.SZG.renderRegionSweep = function renderRegionSweep(data, state) {
               const rightHtml = isDetail && it.scene
                 ? `<span class="item-scene-code">${esc(it.scene)}</span>`
                 : "";
+              const subBadge = it.subType
+                ? `<span class="sub-badge sub-${esc(it.subType)}">${esc(it.subTypeZh || it.subType)}</span>`
+                : "";
               return `
                 <div class="item-row ${it.collected ? "collected" : ""}">
                   <div class="item-left">
                     ${statusHtml}
                     <span class="cat-badge">${esc(it.categoryZh || it.category)}</span>
+                    ${subBadge}
                     <span class="src-badge ${srcCls}">${esc(it.sourceTypeZh || it.sourceType)}</span>
                     ${detailHtml}
                   </div>
@@ -108,7 +112,7 @@ window.SZG.renderRegionSweep = function renderRegionSweep(data, state) {
       <div class="panel-header">
         <div>
           <h2 class="panel-title">按区域扫图（Region Sweep）</h2>
-          <div class="panel-sub">将四大核心材料与迷途跳蚤按区域聚合，方便进入一个区域一次性清干净</div>
+          <div class="panel-sub">将四大核心材料、迷途跳蚤与工具/技能按区域聚合，方便进入一个区域一次性清干净</div>
         </div>
         <div class="panel-sub">
           当前显示 <strong>${filteredRegions.length}</strong> 个区域 · 合计漏拿 <strong class="${totalFilteredMissing === 0 ? "num-done" : "num-missing"}">${totalFilteredMissing}</strong> 项

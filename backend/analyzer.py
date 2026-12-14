@@ -226,6 +226,8 @@ class SaveAnalyzer:
             item = {
                 "id": pt["id"],
                 "category": cat_id,
+                "subType": pt.get("subType"),
+                "subTypeZh": pt.get("subTypeZh"),
                 "sourceType": pt["sourceType"],
                 "sourceTypeZh": source_labels.get(pt["sourceType"], pt["sourceType"]),
                 "mapZone": pt["mapZone"],
@@ -255,6 +257,40 @@ class SaveAnalyzer:
             if isinstance(flea_order_list, list) and (len(flea_order_list) > 0 or (flea_ordinary_saved + flea_special_saved) == 0)
             else (flea_ordinary_saved + flea_special_saved)
         )
+
+        # Official ToolItemManager.GetCount deduplication from playerData.Tools + skill pd_bools
+        non_counted_tools = {"Extractor", "Silk Snare"}
+        tool_count_key_alias = {
+            "Curve Claws Upgraded": "Curve Claws",
+            "Dazzle Bind Upgraded": "Dazzle Bind",
+            "Mosscreep Tool 2": "Mosscreep Tool 1",
+            "Shell Satchel": "Dead Mans Purse",
+            "WebShot Forge": "SilkShot",
+            "WebShot Architect": "SilkShot",
+            "WebShot Weaver": "SilkShot",
+        }
+        skill_alt_fields = {
+            "Silk Spear": "hasNeedleThrow",
+            "Thread Sphere": "hasThreadSphere",
+            "Parry": "hasParry",
+            "Silk Charge": "hasSilkCharge",
+            "Silk Bomb": "hasSilkBomb",
+            "Silk Boss Needle": "hasSilkBossNeedle",
+        }
+        unlocked_skill_keys = {
+            sname for sname, pdfield in skill_alt_fields.items()
+            if (tools.get(sname) or {}).get("IsUnlocked") or bool(pd.get(pdfield, False))
+        }
+        unlocked_rby_keys = set()
+        for tname, tdata in tools.items():
+            if not (tdata or {}).get("IsUnlocked"):
+                continue
+            if tname in non_counted_tools or tname in skill_alt_fields:
+                continue
+            unlocked_rby_keys.add(tool_count_key_alias.get(tname, tname))
+        tool_rby_count = len(unlocked_rby_keys)
+        tool_skill_count = len(unlocked_skill_keys)
+        tool_derived_total = tool_rby_count + tool_skill_count
 
         derived_map: Dict[str, Tuple[Optional[int], Optional[int], Optional[int], str]] = {
             "memory_locket": (
@@ -286,6 +322,12 @@ class SaveAnalyzer:
                 flea_ordinary_saved,
                 flea_special_saved,
                 f"存档 FleasCollectedTargetOrder 长度({flea_derived_total})；普通跳蚤({flea_ordinary_saved}/27) + 特殊跳蚤({flea_special_saved}/3)",
+            ),
+            "tool_skill": (
+                tool_derived_total,
+                tool_rby_count,
+                tool_skill_count,
+                f"playerData.Tools 按官方 CountKey 去重({tool_derived_total})：红蓝黄工具({tool_rby_count}/56) + 灵丝技能({tool_skill_count}/6)",
             ),
             "pale_oil": (
                 collectables.get("Pale_Oil", 0) + max(0, nail_upgrades - 1),

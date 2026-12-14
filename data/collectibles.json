@@ -62,6 +62,16 @@
       "description": "散布在纺络各地的 30 只迷途跳蚤（27 只普通跳蚤 + 3 只特殊跳蚤：克拉特、沃葛、巨蚤），全部解救可推进跳蚤旅团剧情并解锁蚤母之卵与全跳蚤成就。"
     },
     {
+      "id": "tool_skill",
+      "zhName": "工具与技能",
+      "enName": "Tools & Silk Skills",
+      "internalItem": null,
+      "isCore": true,
+      "usedLabel": "红蓝黄工具",
+      "remLabel": "灵丝技能",
+      "description": "按游戏官方 ToolItemManager.GetCount 去重口径统计全部 62 项（红工具 20 + 蓝工具 23 + 黄工具 13 + 灵丝技能 6，含 v1.1 纺络湾新增；自动合并升级形态、丝弹三选一及钢魂模式替换项）。"
+    },
+    {
       "id": "pale_oil",
       "zhName": "苍白油",
       "enName": "Pale Oil",
@@ -2201,6 +2211,1101 @@
       "check": {
         "type": "pd_bool",
         "field": "tamedGiantFlea"
+      }
+    },
+    {
+      "id": "tool_straight_pin",
+      "category": "tool_skill",
+      "subType": "red",
+      "subTypeZh": "攻击(红)",
+      "sourceType": "world",
+      "mapZone": "PATH_OF_BONE",
+      "zoneZh": "髓骨洞窟",
+      "scene": "Bone_12",
+      "detailTitle": "直针",
+      "detailNote": "髓骨洞窟探索拾取",
+      "check": {
+        "type": "tool_unlocked",
+        "tool": "Straight Pin"
+      }
+    },
+    {
+      "id": "tool_tri_pin",
+      "category": "tool_skill",
+      "subType": "red",
+      "subTypeZh": "攻击(红)",
+      "sourceType": "world",
+      "mapZone": "GREYMOOR",
+      "zoneZh": "灰沼",
+      "scene": "Greymoor_15b",
+      "detailTitle": "三重镖",
+      "detailNote": "灰沼探索拾取",
+      "check": {
+        "type": "tool_unlocked",
+        "tool": "Tri Pin"
+      }
+    },
+    {
+      "id": "tool_sting_shard",
+      "category": "tool_skill",
+      "subType": "red",
+      "subTypeZh": "攻击(红)",
+      "sourceType": "shop",
+      "mapZone": "DOCKS",
+      "zoneZh": "深坞",
+      "scene": "Room_Forge",
+      "detailTitle": "蜇刺碎片",
+      "detailNote": "深坞·熔炉之女处消耗制造金属打造",
+      "check": {
+        "type": "tool_unlocked",
+        "tool": "Sting Shard"
+      }
+    },
+    {
+      "id": "tool_tack",
+      "category": "tool_skill",
+      "subType": "red",
+      "subTypeZh": "攻击(红)",
+      "sourceType": "quest_npc",
+      "mapZone": "DUSTPENS",
+      "zoneZh": "罪途",
+      "scene": "Dust_Shack",
+      "detailTitle": "钉刺",
+      "detailNote": "罪途·完成克鲁尔与班金的任务「蟑螂内脏」（亦可补购）",
+      "check": {
+        "type": "tool_unlocked",
+        "tool": "Tack"
+      }
+    },
+    {
+      "id": "tool_harpoon",
+      "category": "tool_skill",
+      "subType": "red",
+      "subTypeZh": "攻击(红)",
+      "sourceType": "world",
+      "mapZone": "SHELLWOOD_THICKET",
+      "zoneZh": "壳木林",
+      "scene": "Belltown_Room_shellwood",
+      "detailTitle": "长针",
+      "detailNote": "壳木林探索拾取",
+      "check": {
+        "type": "tool_unlocked",
+        "tool": "Harpoon"
+      }
+    },
+    {
+      "id": "tool_curve_claws",
+      "category": "tool_skill",
+      "subType": "red",
+      "subTypeZh": "攻击(红)",
+      "sourceType": "shop",
+      "mapZone": "HUNTERS_NEST",
+      "zoneZh": "猎者小径",
+      "scene": "Ant_Merchant",
+      "detailTitle": "弧爪 / 曲镰",
+      "detailNote": "猎者小径·蚂蚁商人购买；后期可在远野 Bone_East_22 升级为「曲镰」",
+      "check": {
+        "type": "any",
+        "conditions": [
+          {
+            "type": "tool_unlocked",
+            "tool": "Curve Claws"
+          },
+          {
+            "type": "tool_unlocked",
+            "tool": "Curve Claws Upgraded"
+          }
+        ]
+      }
+    },
+    {
+      "id": "tool_shakra_ring",
+      "category": "tool_skill",
+      "subType": "red",
+      "subTypeZh": "攻击(红)",
+      "sourceType": "quest_npc",
+      "mapZone": "SWAMP",
+      "zoneZh": "腐汁泽",
+      "scene": "Shadow_21",
+      "detailTitle": "投掷环",
+      "detailNote": "完成沙克拉任务「终迹」获得",
+      "check": {
+        "type": "tool_unlocked",
+        "tool": "Shakra Ring"
+      }
+    },
+    {
+      "id": "tool_pimpilo",
+      "category": "tool_skill",
+      "subType": "red",
+      "subTypeZh": "攻击(红)",
+      "sourceType": "world",
+      "mapZone": "GREYMOOR",
+      "zoneZh": "灰沼",
+      "scene": "Wisp_06",
+      "detailTitle": "爆燃囊",
+      "detailNote": "灰沼/火灵竹丛制作台消耗制造金属打造",
+      "check": {
+        "type": "tool_unlocked",
+        "tool": "Pimpilo"
+      }
+    },
+    {
+      "id": "tool_conch_drill",
+      "category": "tool_skill",
+      "subType": "red",
+      "subTypeZh": "攻击(红)",
+      "sourceType": "world",
+      "mapZone": "RED_CORAL_GORGE",
+      "zoneZh": "卡拉卡沙川",
+      "scene": "Coral_Tower_01",
+      "detailTitle": "螺切刃",
+      "detailNote": "卡拉卡沙川探索拾取",
+      "check": {
+        "type": "tool_unlocked",
+        "tool": "Conch Drill"
+      }
+    },
+    {
+      "id": "tool_silkshot",
+      "category": "tool_skill",
+      "subType": "red",
+      "subTypeZh": "攻击(红)",
+      "sourceType": "shop",
+      "mapZone": "PEAK",
+      "zoneZh": "雪灵山",
+      "scene": "Peak_12",
+      "detailTitle": "丝弹（三选一修复）",
+      "detailNote": "消耗制造金属在雪灵山织巢 / 深坞熔炉之女 / 圣堡工厂建筑师三选一修复",
+      "check": {
+        "type": "any",
+        "conditions": [
+          {
+            "type": "tool_unlocked",
+            "tool": "WebShot Forge"
+          },
+          {
+            "type": "tool_unlocked",
+            "tool": "WebShot Architect"
+          },
+          {
+            "type": "tool_unlocked",
+            "tool": "WebShot Weaver"
+          }
+        ]
+      }
+    },
+    {
+      "id": "tool_screw_attack",
+      "category": "tool_skill",
+      "subType": "red",
+      "subTypeZh": "攻击(红)",
+      "sourceType": "world",
+      "mapZone": "UNDERSTORE",
+      "zoneZh": "圣堡工厂",
+      "scene": "Under_14",
+      "detailTitle": "掘洞钻",
+      "detailNote": "圣堡工厂探索拾取",
+      "check": {
+        "type": "tool_unlocked",
+        "tool": "Screw Attack"
+      }
+    },
+    {
+      "id": "tool_cogwork_saw",
+      "category": "tool_skill",
+      "subType": "red",
+      "subTypeZh": "攻击(红)",
+      "sourceType": "shop",
+      "mapZone": "UNDERSTORE",
+      "zoneZh": "圣堡工厂",
+      "scene": "Under_17",
+      "detailTitle": "机轮刃",
+      "detailNote": "圣堡工厂·第十二席建筑师处消耗制造金属打造",
+      "check": {
+        "type": "tool_unlocked",
+        "tool": "Cogwork Saw"
+      }
+    },
+    {
+      "id": "tool_cogwork_flier",
+      "category": "tool_skill",
+      "subType": "red",
+      "subTypeZh": "攻击(红)",
+      "sourceType": "world",
+      "mapZone": "HANG",
+      "zoneZh": "高庭",
+      "scene": "Hang_09",
+      "detailTitle": "齿轮蜂",
+      "detailNote": "高庭制作台消耗制造金属打造",
+      "check": {
+        "type": "tool_unlocked",
+        "tool": "Cogwork Flier"
+      }
+    },
+    {
+      "id": "tool_rosary_cannon",
+      "category": "tool_skill",
+      "subType": "red",
+      "subTypeZh": "攻击(红)",
+      "sourceType": "world",
+      "mapZone": "HANG",
+      "zoneZh": "高庭",
+      "scene": "Hang_06_bank",
+      "detailTitle": "念珠炮",
+      "detailNote": "高庭金库内拾取",
+      "check": {
+        "type": "tool_unlocked",
+        "tool": "Rosary Cannon"
+      }
+    },
+    {
+      "id": "tool_lightning_rod",
+      "category": "tool_skill",
+      "subType": "red",
+      "subTypeZh": "攻击(红)",
+      "sourceType": "world",
+      "mapZone": "ARBORIUM",
+      "zoneZh": "忆廊",
+      "scene": "Arborium_07",
+      "detailTitle": "电枢球",
+      "detailNote": "忆廊探索拾取",
+      "check": {
+        "type": "tool_unlocked",
+        "tool": "Lightning Rod"
+      }
+    },
+    {
+      "id": "tool_flintstone",
+      "category": "tool_skill",
+      "subType": "red",
+      "subTypeZh": "攻击(红)",
+      "sourceType": "world",
+      "mapZone": "DOCKS",
+      "zoneZh": "深坞",
+      "scene": "Dock_02b",
+      "detailTitle": "燧石板",
+      "detailNote": "深坞探索拾取",
+      "check": {
+        "type": "tool_unlocked",
+        "tool": "Flintstone"
+      }
+    },
+    {
+      "id": "tool_flea_brew",
+      "category": "tool_skill",
+      "subType": "red",
+      "subTypeZh": "攻击(红)",
+      "sourceType": "quest_npc",
+      "mapZone": "PATH_OF_BONE",
+      "zoneZh": "髓骨洞窟",
+      "scene": "Bone_10",
+      "detailTitle": "跳蚤秘酿",
+      "detailNote": "完成跳蚤旅团任务「迷途跳蚤」获得",
+      "check": {
+        "type": "tool_unlocked",
+        "tool": "Flea Brew"
+      }
+    },
+    {
+      "id": "tool_lifeblood_syringe",
+      "category": "tool_skill",
+      "subType": "red",
+      "subTypeZh": "攻击(红)",
+      "sourceType": "quest_npc",
+      "mapZone": "CRAWLSPACE",
+      "zoneZh": "沙噬虫道",
+      "scene": "Crawl_01",
+      "detailTitle": "生质液瓶",
+      "detailNote": "沙噬虫道·完成炼金师奇洛托任务「炼金助手」获得",
+      "check": {
+        "type": "tool_unlocked",
+        "tool": "Lifeblood Syringe"
+      }
+    },
+    {
+      "id": "tool_dustpilo",
+      "category": "tool_skill",
+      "subType": "red",
+      "subTypeZh": "攻击(红)",
+      "sourceType": "world",
+      "mapZone": "BAY_FORT",
+      "zoneZh": "劫掠者堡垒",
+      "scene": "Bay_Fort_11",
+      "detailTitle": "盐爆弹",
+      "detailNote": "劫掠者堡垒拾取（亦可在纺络湾商店购买）",
+      "check": {
+        "type": "tool_unlocked",
+        "tool": "Dustpilo"
+      }
+    },
+    {
+      "id": "tool_linecaster",
+      "category": "tool_skill",
+      "subType": "red",
+      "subTypeZh": "攻击(红)",
+      "sourceType": "quest_npc",
+      "mapZone": "UNDERSEA",
+      "zoneZh": "地下海",
+      "scene": "Bay_Mansion_Interior",
+      "detailTitle": "投线器",
+      "detailNote": "地下海宅邸内剧情/对话获得",
+      "check": {
+        "type": "tool_unlocked",
+        "tool": "Linecaster"
+      }
+    },
+    {
+      "id": "tool_mosscreep_eye",
+      "category": "tool_skill",
+      "subType": "blue",
+      "subTypeZh": "防御(蓝)",
+      "sourceType": "quest_npc",
+      "mapZone": "BONETOWN",
+      "zoneZh": "骸底镇",
+      "scene": "Mosstown_02c",
+      "detailTitle": "德鲁伊之眼 / 德鲁伊双瞳",
+      "detailNote": "骸底镇·苔藓德鲁伊任务获得，交齐苔莓后升级为「德鲁伊双瞳」",
+      "check": {
+        "type": "any",
+        "conditions": [
+          {
+            "type": "tool_unlocked",
+            "tool": "Mosscreep Tool 1"
+          },
+          {
+            "type": "tool_unlocked",
+            "tool": "Mosscreep Tool 2"
+          }
+        ]
+      }
+    },
+    {
+      "id": "tool_lava_charm",
+      "category": "tool_skill",
+      "subType": "blue",
+      "subTypeZh": "防御(蓝)",
+      "sourceType": "shop",
+      "mapZone": "DOCKS",
+      "zoneZh": "深坞",
+      "scene": "Room_Forge",
+      "detailTitle": "熔岩钟",
+      "detailNote": "深坞·熔炉之女处消耗制造金属打造",
+      "check": {
+        "type": "tool_unlocked",
+        "tool": "Lava Charm"
+      }
+    },
+    {
+      "id": "tool_bell_bind",
+      "category": "tool_skill",
+      "subType": "blue",
+      "subTypeZh": "防御(蓝)",
+      "sourceType": "world",
+      "mapZone": "WILDS",
+      "zoneZh": "远野",
+      "scene": "Dock_03b",
+      "detailTitle": "护佑钟",
+      "detailNote": "远野探索拾取",
+      "check": {
+        "type": "tool_unlocked",
+        "tool": "Bell Bind"
+      }
+    },
+    {
+      "id": "tool_fractured_mask",
+      "category": "tool_skill",
+      "subType": "blue",
+      "subTypeZh": "防御(蓝)",
+      "sourceType": "shop",
+      "mapZone": "HUNTERS_NEST",
+      "zoneZh": "猎者小径",
+      "scene": "Ant_Merchant",
+      "detailTitle": "裂痕面具",
+      "detailNote": "猎者小径·蚂蚁商人购买",
+      "check": {
+        "type": "tool_unlocked",
+        "tool": "Fractured Mask"
+      }
+    },
+    {
+      "id": "tool_multibind",
+      "category": "tool_skill",
+      "subType": "blue",
+      "subTypeZh": "防御(蓝)",
+      "sourceType": "shop",
+      "mapZone": "BELLTOWN",
+      "zoneZh": "钟心镇",
+      "scene": "Belltown",
+      "detailTitle": "多重缚丝器",
+      "detailNote": "钟心镇商店购买",
+      "check": {
+        "type": "tool_unlocked",
+        "tool": "Multibind"
+      }
+    },
+    {
+      "id": "tool_white_ring",
+      "category": "tool_skill",
+      "subType": "blue",
+      "subTypeZh": "防御(蓝)",
+      "sourceType": "world",
+      "mapZone": "WEAVER_SHRINE",
+      "zoneZh": "阿特拉织巢",
+      "scene": "Weave_03",
+      "detailTitle": "织光仪",
+      "detailNote": "阿特拉织巢探索拾取",
+      "check": {
+        "type": "tool_unlocked",
+        "tool": "White Ring"
+      }
+    },
+    {
+      "id": "tool_brolly_spike",
+      "category": "tool_skill",
+      "subType": "blue",
+      "subTypeZh": "防御(蓝)",
+      "sourceType": "shop",
+      "mapZone": "UNDERSTORE",
+      "zoneZh": "圣堡工厂",
+      "scene": "Under_17",
+      "detailTitle": "锯齿环",
+      "detailNote": "圣堡工厂·第十二席建筑师处消耗制造金属打造",
+      "check": {
+        "type": "tool_unlocked",
+        "tool": "Brolly Spike"
+      }
+    },
+    {
+      "id": "tool_quickbind",
+      "category": "tool_skill",
+      "subType": "blue",
+      "subTypeZh": "防御(蓝)",
+      "sourceType": "world",
+      "mapZone": "WARD",
+      "zoneZh": "白愈厅",
+      "scene": "Ward_03",
+      "detailTitle": "注丝套针",
+      "detailNote": "白愈厅探索拾取",
+      "check": {
+        "type": "tool_unlocked",
+        "tool": "Quickbind"
+      }
+    },
+    {
+      "id": "tool_spool_extender",
+      "category": "tool_skill",
+      "subType": "blue",
+      "subTypeZh": "防御(蓝)",
+      "sourceType": "shop",
+      "mapZone": "CITY_OF_SONG",
+      "zoneZh": "圣堡",
+      "scene": "Song_Enclave",
+      "detailTitle": "丝轴延展器",
+      "detailNote": "圣堡·圣歌盟地商人购买",
+      "check": {
+        "type": "tool_unlocked",
+        "tool": "Spool Extender"
+      }
+    },
+    {
+      "id": "tool_reserve_bind",
+      "category": "tool_skill",
+      "subType": "blue",
+      "subTypeZh": "防御(蓝)",
+      "sourceType": "world",
+      "mapZone": "HANG",
+      "zoneZh": "高庭",
+      "scene": "Hang_17b",
+      "detailTitle": "储备缚丝",
+      "detailNote": "高庭探索拾取（后期亦可于格林德尔商店补买）",
+      "check": {
+        "type": "tool_unlocked",
+        "tool": "Reserve Bind"
+      }
+    },
+    {
+      "id": "tool_dazzle_bind",
+      "category": "tool_skill",
+      "subType": "blue",
+      "subTypeZh": "防御(蓝)",
+      "sourceType": "quest_npc",
+      "mapZone": "LIBRARY",
+      "zoneZh": "低语书库",
+      "scene": "Library_13",
+      "detailTitle": "爪镜 / 双生爪镜",
+      "detailNote": "低语书库剧场击败特罗比奥获得；第三幕任务「苦痛巡礼」升级为「双生爪镜」",
+      "check": {
+        "type": "any",
+        "conditions": [
+          {
+            "type": "tool_unlocked",
+            "tool": "Dazzle Bind"
+          },
+          {
+            "type": "tool_unlocked",
+            "tool": "Dazzle Bind Upgraded"
+          }
+        ]
+      }
+    },
+    {
+      "id": "tool_revenge_crystal",
+      "category": "tool_skill",
+      "subType": "blue",
+      "subTypeZh": "防御(蓝)",
+      "sourceType": "world",
+      "mapZone": "PEAK",
+      "zoneZh": "雪灵山",
+      "scene": "Bellway_Peak_02",
+      "detailTitle": "记忆晶石",
+      "detailNote": "雪灵山探索拾取",
+      "check": {
+        "type": "tool_unlocked",
+        "tool": "Revenge Crystal"
+      }
+    },
+    {
+      "id": "tool_thief_claw",
+      "category": "tool_skill",
+      "subType": "blue",
+      "subTypeZh": "防御(蓝)",
+      "sourceType": "shop",
+      "mapZone": "JUDGE_STEPS",
+      "zoneZh": "风蚀长阶",
+      "scene": "Coral_42",
+      "detailTitle": "撬赃钩",
+      "detailNote": "风蚀长阶·格林德尔商店购买",
+      "check": {
+        "type": "tool_unlocked",
+        "tool": "Thief Claw"
+      }
+    },
+    {
+      "id": "tool_zap_imbuement",
+      "category": "tool_skill",
+      "subType": "blue",
+      "subTypeZh": "防御(蓝)",
+      "sourceType": "world",
+      "mapZone": "RED_CORAL_GORGE",
+      "zoneZh": "卡拉卡沙川",
+      "scene": "Coral_29",
+      "detailTitle": "伏特丝",
+      "detailNote": "卡拉卡沙川探索拾取",
+      "check": {
+        "type": "tool_unlocked",
+        "tool": "Zap Imbuement"
+      }
+    },
+    {
+      "id": "tool_quick_sling",
+      "category": "tool_skill",
+      "subType": "blue",
+      "subTypeZh": "防御(蓝)",
+      "sourceType": "world",
+      "mapZone": "SWAMP",
+      "zoneZh": "腐汁泽",
+      "scene": "Shadow_11",
+      "detailTitle": "速射索",
+      "detailNote": "腐汁泽探索拾取",
+      "check": {
+        "type": "tool_unlocked",
+        "tool": "Quick Sling"
+      }
+    },
+    {
+      "id": "tool_maggot_charm",
+      "category": "tool_skill",
+      "subType": "blue",
+      "subTypeZh": "防御(蓝)",
+      "sourceType": "world",
+      "mapZone": "AQUEDUCT",
+      "zoneZh": "腐殖渠",
+      "scene": "Aqueduct_06",
+      "detailTitle": "纯净花环",
+      "detailNote": "腐殖渠探索拾取",
+      "check": {
+        "type": "tool_unlocked",
+        "tool": "Maggot Charm"
+      }
+    },
+    {
+      "id": "tool_longneedle",
+      "category": "tool_skill",
+      "subType": "blue",
+      "subTypeZh": "防御(蓝)",
+      "sourceType": "quest_npc",
+      "mapZone": "AQUEDUCT",
+      "zoneZh": "腐殖渠",
+      "scene": "Aqueduct_05",
+      "detailTitle": "长爪",
+      "detailNote": "腐殖渠·完成女猎手任务「育巢盛宴 / 遗孤盛宴」获得",
+      "check": {
+        "type": "tool_unlocked",
+        "tool": "Longneedle"
+      }
+    },
+    {
+      "id": "tool_wisp_lantern",
+      "category": "tool_skill",
+      "subType": "blue",
+      "subTypeZh": "防御(蓝)",
+      "sourceType": "world",
+      "mapZone": "WISP",
+      "zoneZh": "火灵竹丛",
+      "scene": "Belltown_08",
+      "detailTitle": "灵火提灯",
+      "detailNote": "火灵竹丛探索/击败火灵之父拾取",
+      "check": {
+        "type": "tool_unlocked",
+        "tool": "Wisp Lantern"
+      }
+    },
+    {
+      "id": "tool_flea_charm",
+      "category": "tool_skill",
+      "subType": "blue",
+      "subTypeZh": "防御(蓝)",
+      "sourceType": "quest_npc",
+      "mapZone": "AQUEDUCT",
+      "zoneZh": "腐殖渠",
+      "scene": "Aqueduct_05",
+      "detailTitle": "蚤母卵",
+      "detailNote": "腐殖渠·蚤托邦解救全部 30 只迷途跳蚤后由团长穆什卡赠予",
+      "check": {
+        "type": "tool_unlocked",
+        "tool": "Flea Charm"
+      }
+    },
+    {
+      "id": "tool_pinstress_tool",
+      "category": "tool_skill",
+      "subType": "blue",
+      "subTypeZh": "防御(蓝)",
+      "sourceType": "quest_npc",
+      "mapZone": "JUDGE_STEPS",
+      "zoneZh": "风蚀长阶",
+      "scene": "Coral_42",
+      "detailTitle": "针徽",
+      "detailNote": "风蚀长阶·完成针姬任务「针锋对决」获得",
+      "check": {
+        "type": "tool_unlocked",
+        "tool": "Pinstress Tool"
+      }
+    },
+    {
+      "id": "tool_poison_pouch",
+      "category": "tool_skill",
+      "subType": "blue",
+      "subTypeZh": "防御(蓝)",
+      "sourceType": "quest_npc",
+      "mapZone": "SHELLWOOD_THICKET",
+      "zoneZh": "壳木林",
+      "scene": "Room_Witch",
+      "detailTitle": "花芯囊",
+      "detailNote": "壳木林·完成灰根任务「花芯仪式」获得",
+      "check": {
+        "type": "tool_unlocked",
+        "tool": "Poison Pouch"
+      }
+    },
+    {
+      "id": "tool_deep_pearl",
+      "category": "tool_skill",
+      "subType": "blue",
+      "subTypeZh": "防御(蓝)",
+      "sourceType": "world",
+      "mapZone": "KELP_FOREST",
+      "zoneZh": "溺亡海渊",
+      "scene": "Bay_Cave_10",
+      "detailTitle": "深海珍珠",
+      "detailNote": "溺亡海渊探索拾取",
+      "check": {
+        "type": "tool_unlocked",
+        "tool": "Deep Pearl"
+      }
+    },
+    {
+      "id": "tool_salt_satchel",
+      "category": "tool_skill",
+      "subType": "blue",
+      "subTypeZh": "防御(蓝)",
+      "sourceType": "quest_npc",
+      "mapZone": "PHARLOOM_BAY",
+      "zoneZh": "纺络湾",
+      "scene": "Bay_01",
+      "detailTitle": "盐袋",
+      "detailNote": "纺络湾·完成任务「取回斯奎布拟饵」获得",
+      "check": {
+        "type": "tool_unlocked",
+        "tool": "Salt Satchel"
+      }
+    },
+    {
+      "id": "tool_compass",
+      "category": "tool_skill",
+      "subType": "yellow",
+      "subTypeZh": "探索(黄)",
+      "sourceType": "shop",
+      "mapZone": "BONETOWN",
+      "zoneZh": "骸底镇",
+      "scene": "Bonetown",
+      "detailTitle": "罗盘",
+      "detailNote": "骸底镇·地图商沙克拉处购买",
+      "check": {
+        "type": "tool_unlocked",
+        "tool": "Compass"
+      }
+    },
+    {
+      "id": "tool_bone_necklace",
+      "category": "tool_skill",
+      "subType": "yellow",
+      "subTypeZh": "探索(黄)",
+      "sourceType": "world",
+      "mapZone": "PATH_OF_BONE",
+      "zoneZh": "髓骨洞窟",
+      "scene": "Bone_17",
+      "detailTitle": "碎壳挂坠",
+      "detailNote": "髓骨洞窟探索拾取",
+      "check": {
+        "type": "tool_unlocked",
+        "tool": "Bone Necklace"
+      }
+    },
+    {
+      "id": "tool_rosary_magnet",
+      "category": "tool_skill",
+      "subType": "yellow",
+      "subTypeZh": "探索(黄)",
+      "sourceType": "shop",
+      "mapZone": "BONETOWN",
+      "zoneZh": "骸底镇",
+      "scene": "Bonetown",
+      "detailTitle": "磁石胸针",
+      "detailNote": "骸底镇商店购买（后期亦可在格林德尔补买）",
+      "check": {
+        "type": "tool_unlocked",
+        "tool": "Rosary Magnet"
+      }
+    },
+    {
+      "id": "tool_weighted_anklet",
+      "category": "tool_skill",
+      "subType": "yellow",
+      "subTypeZh": "探索(黄)",
+      "sourceType": "shop",
+      "mapZone": "WILDS",
+      "zoneZh": "远野",
+      "scene": "Bone_East_10_Room",
+      "detailTitle": "负重环带",
+      "detailNote": "远野·朝圣者憩所商店购买",
+      "check": {
+        "type": "tool_unlocked",
+        "tool": "Weighted Anklet"
+      }
+    },
+    {
+      "id": "tool_barbed_wire",
+      "category": "tool_skill",
+      "subType": "yellow",
+      "subTypeZh": "探索(黄)",
+      "sourceType": "world",
+      "mapZone": "DUSTPENS",
+      "zoneZh": "罪途",
+      "scene": "Dust_Barb",
+      "detailTitle": "棘刺手环",
+      "detailNote": "罪途探索拾取",
+      "check": {
+        "type": "tool_unlocked",
+        "tool": "Barbed Wire"
+      }
+    },
+    {
+      "id": "tool_dead_mans_purse",
+      "category": "tool_skill",
+      "subType": "yellow",
+      "subTypeZh": "探索(黄)",
+      "sourceType": "world",
+      "mapZone": "CRAWLSPACE",
+      "zoneZh": "沙噬虫道",
+      "scene": "Crawl_01",
+      "detailTitle": "亡虫囊（钢魂模式：壳囊）",
+      "detailNote": "沙噬虫道探索拾取（钢铁之魂模式下自动替换为「壳囊」）",
+      "check": {
+        "type": "any",
+        "conditions": [
+          {
+            "type": "tool_unlocked",
+            "tool": "Dead Mans Purse"
+          },
+          {
+            "type": "tool_unlocked",
+            "tool": "Shell Satchel"
+          }
+        ]
+      }
+    },
+    {
+      "id": "tool_magnetite_dice",
+      "category": "tool_skill",
+      "subType": "yellow",
+      "subTypeZh": "探索(黄)",
+      "sourceType": "quest_npc",
+      "mapZone": "JUDGE_STEPS",
+      "zoneZh": "风蚀长阶",
+      "scene": "Coral_33",
+      "detailTitle": "磁石骰",
+      "detailNote": "风蚀长阶骰子小游戏赢得（后期亦可在格林德尔商店补买）",
+      "check": {
+        "type": "tool_unlocked",
+        "tool": "Magnetite Dice"
+      }
+    },
+    {
+      "id": "tool_scuttlebrace",
+      "category": "tool_skill",
+      "subType": "yellow",
+      "subTypeZh": "探索(黄)",
+      "sourceType": "shop",
+      "mapZone": "UNDERSTORE",
+      "zoneZh": "圣堡工厂",
+      "scene": "Under_17",
+      "detailTitle": "迅捷脊锁",
+      "detailNote": "圣堡工厂·第十二席建筑师处消耗制造金属打造",
+      "check": {
+        "type": "tool_unlocked",
+        "tool": "Scuttlebrace"
+      }
+    },
+    {
+      "id": "tool_wallcling",
+      "category": "tool_skill",
+      "subType": "yellow",
+      "subTypeZh": "探索(黄)",
+      "sourceType": "shop",
+      "mapZone": "CITY_OF_SONG",
+      "zoneZh": "圣堡",
+      "scene": "Song_Enclave",
+      "detailTitle": "登极握爪",
+      "detailNote": "圣堡·圣歌盟地商人购买",
+      "check": {
+        "type": "tool_unlocked",
+        "tool": "Wallcling"
+      }
+    },
+    {
+      "id": "tool_musician_charm",
+      "category": "tool_skill",
+      "subType": "yellow",
+      "subTypeZh": "探索(黄)",
+      "sourceType": "shop",
+      "mapZone": "CITY_OF_SONG",
+      "zoneZh": "圣堡",
+      "scene": "Song_Enclave",
+      "detailTitle": "蛛丝弦",
+      "detailNote": "圣堡·圣歌盟地商人购买",
+      "check": {
+        "type": "tool_unlocked",
+        "tool": "Musician Charm"
+      }
+    },
+    {
+      "id": "tool_sprintmaster",
+      "category": "tool_skill",
+      "subType": "yellow",
+      "subTypeZh": "探索(黄)",
+      "sourceType": "world",
+      "mapZone": "WILDS",
+      "zoneZh": "远野",
+      "scene": "Bone_East_Weavehome",
+      "detailTitle": "丝速脚环",
+      "detailNote": "远野织巢内拾取",
+      "check": {
+        "type": "tool_unlocked",
+        "tool": "Sprintmaster"
+      }
+    },
+    {
+      "id": "tool_thief_charm",
+      "category": "tool_skill",
+      "subType": "yellow",
+      "subTypeZh": "探索(黄)",
+      "sourceType": "shop",
+      "mapZone": "JUDGE_STEPS",
+      "zoneZh": "风蚀长阶",
+      "scene": "Coral_42",
+      "detailTitle": "窃贼印记",
+      "detailNote": "风蚀长阶·格林德尔商店购买",
+      "check": {
+        "type": "tool_unlocked",
+        "tool": "Thief Charm"
+      }
+    },
+    {
+      "id": "tool_treasure_tracker",
+      "category": "tool_skill",
+      "subType": "yellow",
+      "subTypeZh": "探索(黄)",
+      "sourceType": "shop",
+      "mapZone": "PHARLOOM_BAY",
+      "zoneZh": "纺络湾",
+      "scene": "Bay_Shop",
+      "detailTitle": "寻宝仪",
+      "detailNote": "纺络湾商店购买",
+      "check": {
+        "type": "tool_unlocked",
+        "tool": "Treasure Tracker"
+      }
+    },
+    {
+      "id": "tool_silk_spear",
+      "category": "tool_skill",
+      "subType": "skill",
+      "subTypeZh": "灵丝技能",
+      "sourceType": "world",
+      "mapZone": "BONETOWN",
+      "zoneZh": "骸底镇",
+      "scene": "Mosstown_02",
+      "detailTitle": "丝之矛",
+      "detailNote": "骸底镇·编织者圣坛习得",
+      "check": {
+        "type": "any",
+        "conditions": [
+          {
+            "type": "tool_unlocked",
+            "tool": "Silk Spear"
+          },
+          {
+            "type": "pd_bool",
+            "field": "hasNeedleThrow"
+          }
+        ]
+      }
+    },
+    {
+      "id": "tool_thread_sphere",
+      "category": "tool_skill",
+      "subType": "skill",
+      "subTypeZh": "灵丝技能",
+      "sourceType": "world",
+      "mapZone": "GREYMOOR",
+      "zoneZh": "灰沼",
+      "scene": "Greymoor_22",
+      "detailTitle": "灵丝风暴",
+      "detailNote": "灰沼·编织者圣坛习得",
+      "check": {
+        "type": "any",
+        "conditions": [
+          {
+            "type": "tool_unlocked",
+            "tool": "Thread Sphere"
+          },
+          {
+            "type": "pd_bool",
+            "field": "hasThreadSphere"
+          }
+        ]
+      }
+    },
+    {
+      "id": "tool_parry",
+      "category": "tool_skill",
+      "subType": "skill",
+      "subTypeZh": "灵丝技能",
+      "sourceType": "quest_npc",
+      "mapZone": "SWAMP",
+      "zoneZh": "腐汁泽",
+      "scene": "Organ_01",
+      "detailTitle": "十字绣",
+      "detailNote": "腐汁泽·废气器官击败幽影获得",
+      "check": {
+        "type": "any",
+        "conditions": [
+          {
+            "type": "tool_unlocked",
+            "tool": "Parry"
+          },
+          {
+            "type": "pd_bool",
+            "field": "hasParry"
+          }
+        ]
+      }
+    },
+    {
+      "id": "tool_silk_charge",
+      "category": "tool_skill",
+      "subType": "skill",
+      "subTypeZh": "灵丝技能",
+      "sourceType": "world",
+      "mapZone": "CRAWLSPACE",
+      "zoneZh": "沙噬虫道",
+      "scene": "Crawl_05",
+      "detailTitle": "丝刃冲刺",
+      "detailNote": "沙噬虫道·编织者圣坛习得",
+      "check": {
+        "type": "any",
+        "conditions": [
+          {
+            "type": "tool_unlocked",
+            "tool": "Silk Charge"
+          },
+          {
+            "type": "pd_bool",
+            "field": "hasSilkCharge"
+          }
+        ]
+      }
+    },
+    {
+      "id": "tool_silk_bomb",
+      "category": "tool_skill",
+      "subType": "skill",
+      "subTypeZh": "灵丝技能",
+      "sourceType": "quest_npc",
+      "mapZone": "THE_SLAB",
+      "zoneZh": "罪石牢狱",
+      "scene": "Slab_10b",
+      "detailTitle": "符文之怒",
+      "detailNote": "罪石牢狱·击败初始罪者习得",
+      "check": {
+        "type": "any",
+        "conditions": [
+          {
+            "type": "tool_unlocked",
+            "tool": "Silk Bomb"
+          },
+          {
+            "type": "pd_bool",
+            "field": "hasSilkBomb"
+          }
+        ]
+      }
+    },
+    {
+      "id": "tool_silk_boss_needle",
+      "category": "tool_skill",
+      "subType": "skill",
+      "subTypeZh": "灵丝技能",
+      "sourceType": "world",
+      "mapZone": "CRADLE",
+      "zoneZh": "摇篮圣所",
+      "scene": "Cradle_03_Destroyed",
+      "detailTitle": "苍白之爪",
+      "detailNote": "摇篮圣所（第三幕废墟）习得",
+      "check": {
+        "type": "any",
+        "conditions": [
+          {
+            "type": "tool_unlocked",
+            "tool": "Silk Boss Needle"
+          },
+          {
+            "type": "pd_bool",
+            "field": "hasSilkBossNeedle"
+          }
+        ]
       }
     }
   ]

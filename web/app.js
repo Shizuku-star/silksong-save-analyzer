@@ -1,6 +1,6 @@
 (() => {
   const esc = window.SZG.escapeHtml;
-  const CORE_IDS = ["memory_locket", "mask_shard", "spool_fragment", "craftmetal", "lost_flea"];
+  const CORE_IDS = ["memory_locket", "mask_shard", "spool_fragment", "craftmetal", "lost_flea", "tool_skill"];
 
   const state = {
     saveDir: null,
@@ -15,6 +15,7 @@
     autoWatch: true,
     catOnlyMissingZones: false,
     catShowCollected: false,
+    catSubType: "all",
     catSearch: "",
     sweepOnlyMissing: true,
     sweepShowCollected: false,
@@ -314,6 +315,12 @@
       if (jump) {
         state.activeTab = jump.dataset.jumpTab;
         localStorage.setItem("szg_tab", state.activeTab);
+        renderActiveTab();
+        return;
+      }
+      const subBtn = e.target.closest("[data-cat-subtype]");
+      if (subBtn) {
+        state.catSubType = subBtn.dataset.catSubtype;
         renderActiveTab();
       }
     });

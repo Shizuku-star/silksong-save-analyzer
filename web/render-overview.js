@@ -145,7 +145,7 @@ window.SZG.renderOverview = function renderOverview(data, state) {
     <section class="panel">
       <div class="panel-header">
         <h2 class="panel-title">全材料与收集品总览</h2>
-        <span class="panel-sub">点击核心补漏卡片（含迷途跳蚤）可直接跳转对应标签页</span>
+        <span class="panel-sub">点击核心补漏卡片（含迷途跳蚤、工具与技能）可直接跳转对应标签页</span>
       </div>
       <div class="cards-grid">${cardsHtml}</div>
       <div class="table-wrap">

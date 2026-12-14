@@ -242,6 +242,24 @@
 .src-shop { background: var(--gold-soft); color: var(--gold); border-color: rgba(217, 178, 111, 0.35); }
 .src-quest_npc { background: rgba(164, 122, 230, 0.18); color: #ccaef7; border-color: rgba(164, 122, 230, 0.38); }
 .cat-badge { background: var(--crimson-soft); color: #ff99a5; border-color: rgba(224, 70, 89, 0.35); }
+.sub-badge { font-size: 11px; padding: 2px 8px; border-radius: 999px; border: 1px solid transparent; font-weight: 600; }
+.sub-red { background: rgba(224, 70, 89, 0.2); color: #ff94a1; border-color: rgba(224, 70, 89, 0.45); }
+.sub-blue { background: rgba(94, 160, 230, 0.2); color: #9bc8f7; border-color: rgba(94, 160, 230, 0.45); }
+.sub-yellow { background: rgba(217, 178, 111, 0.2); color: #f2d59b; border-color: rgba(217, 178, 111, 0.45); }
+.sub-skill { background: rgba(164, 122, 230, 0.22); color: #d6bfff; border-color: rgba(164, 122, 230, 0.48); }
+.subtype-bar { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
+.sub-filter-btn {
+  border: 1px solid var(--border);
+  background: var(--bg-card);
+  color: var(--text-muted);
+  padding: 5px 11px;
+  border-radius: 999px;
+  font-size: 12px;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+.sub-filter-btn:hover { color: var(--text); border-color: var(--border-strong); }
+.sub-filter-btn.active { background: var(--crimson-soft); color: var(--text); border-color: var(--crimson); font-weight: 700; }
 .sweep-pill {
   font-size: 11px;
   padding: 2px 8px;
