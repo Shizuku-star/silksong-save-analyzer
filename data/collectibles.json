@@ -1,0 +1,2207 @@
+{
+  "schemaVersion": 1,
+  "gameVersionExtracted": "1.1.33339 (Unity 6000.0.61f1)",
+  "sourceTypeLabels": {
+    "world": "地图探索拾取",
+    "shop": "商店购买",
+    "quest_npc": "任务或 NPC 奖励"
+  },
+  "categories": [
+    {
+      "id": "memory_locket",
+      "zhName": "忆境纪念盒",
+      "enName": "Memory Locket",
+      "internalItem": "Crest Socket Unlocker",
+      "isCore": true,
+      "usedLabel": "已开纹章槽",
+      "remLabel": "背包剩余",
+      "description": "用于解锁各纹章（Crest）上默认锁定的工具槽位。"
+    },
+    {
+      "id": "mask_shard",
+      "zhName": "面具碎片",
+      "enName": "Mask Shard",
+      "internalItem": "Heart Piece",
+      "isCore": true,
+      "usedLabel": "已合成碎片",
+      "remLabel": "当前零散",
+      "conversionRatio": 4,
+      "baseMax": 5,
+      "description": "每收集 4 片合成 1 格生命值上限（初始 5 格，最高 10 格）。"
+    },
+    {
+      "id": "spool_fragment",
+      "zhName": "灵丝轴碎片",
+      "enName": "Spool Fragment",
+      "internalItem": "Silk Spool",
+      "isCore": true,
+      "usedLabel": "已合成碎片",
+      "remLabel": "当前零散",
+      "conversionRatio": 2,
+      "baseMax": 9,
+      "description": "每收集 2 块合成 1 格灵丝上限（初始 9 格，最高 18 格）。"
+    },
+    {
+      "id": "craftmetal",
+      "zhName": "制造金属",
+      "enName": "Craftmetal",
+      "internalItem": "Tool Metal",
+      "isCore": true,
+      "usedLabel": "已消耗打造",
+      "remLabel": "背包剩余",
+      "description": "用于在熔炉之女、建筑师或野外制作台打造/修复特殊工具。"
+    },
+    {
+      "id": "lost_flea",
+      "zhName": "迷途跳蚤",
+      "enName": "Lost Flea",
+      "internalItem": null,
+      "isCore": true,
+      "usedLabel": "普通跳蚤",
+      "remLabel": "特殊跳蚤",
+      "description": "散布在纺络各地的 30 只迷途跳蚤（27 只普通跳蚤 + 3 只特殊跳蚤：克拉特、沃葛、巨蚤），全部解救可推进跳蚤旅团剧情并解锁蚤母之卵与全跳蚤成就。"
+    },
+    {
+      "id": "pale_oil",
+      "zhName": "苍白油",
+      "enName": "Pale Oil",
+      "internalItem": "Pale_Oil",
+      "isCore": false,
+      "usedLabel": "已用于锻针",
+      "remLabel": "背包剩余",
+      "description": "交给钟心镇针匠升级织针（第 1 次免费，后 3 次每次消耗 1 瓶）。"
+    },
+    {
+      "id": "simple_key",
+      "zhName": "简易钥匙",
+      "enName": "Simple Key",
+      "internalItem": "Simple Key",
+      "isCore": false,
+      "usedLabel": "已开启锁门",
+      "remLabel": "背包剩余",
+      "description": "用于开启纺络各地的 5 扇简易锁门。"
+    }
+  ],
+  "mapZones": {
+    "NONE": {
+      "id": 0,
+      "code": "NONE",
+      "zh": "未知区域"
+    },
+    "TEST_AREA": {
+      "id": 1,
+      "code": "TEST_AREA",
+      "zh": "TEST_AREA"
+    },
+    "PATH_OF_BONE": {
+      "id": 2,
+      "code": "PATH_OF_BONE",
+      "zh": "髓骨洞窟"
+    },
+    "GREYMOOR": {
+      "id": 3,
+      "code": "GREYMOOR",
+      "zh": "灰沼"
+    },
+    "SHELLWOOD_THICKET": {
+      "id": 4,
+      "code": "SHELLWOOD_THICKET",
+      "zh": "壳木林"
+    },
+    "RED_CORAL_GORGE": {
+      "id": 5,
+      "code": "RED_CORAL_GORGE",
+      "zh": "卡拉卡沙川"
+    },
+    "CITY_OF_SONG": {
+      "id": 6,
+      "code": "CITY_OF_SONG",
+      "zh": "圣堡"
+    },
+    "THE_SLAB": {
+      "id": 7,
+      "code": "THE_SLAB",
+      "zh": "罪石牢狱"
+    },
+    "GLOOM": {
+      "id": 8,
+      "code": "GLOOM",
+      "zh": "GLOOM"
+    },
+    "DUSTPENS": {
+      "id": 9,
+      "code": "DUSTPENS",
+      "zh": "罪途"
+    },
+    "BELLTOWN": {
+      "id": 10,
+      "code": "BELLTOWN",
+      "zh": "钟心镇"
+    },
+    "HUNTERS_NEST": {
+      "id": 11,
+      "code": "HUNTERS_NEST",
+      "zh": "猎者小径"
+    },
+    "BONETOWN": {
+      "id": 12,
+      "code": "BONETOWN",
+      "zh": "骸底镇"
+    },
+    "MOSS_CAVE": {
+      "id": 13,
+      "code": "MOSS_CAVE",
+      "zh": "苔藓洞穴"
+    },
+    "PHARLOOM_BAY": {
+      "id": 14,
+      "code": "PHARLOOM_BAY",
+      "zh": "纺络湾"
+    },
+    "DOCKS": {
+      "id": 15,
+      "code": "DOCKS",
+      "zh": "深坞"
+    },
+    "WILDS": {
+      "id": 16,
+      "code": "WILDS",
+      "zh": "远野"
+    },
+    "WEAVER_SHRINE": {
+      "id": 17,
+      "code": "WEAVER_SHRINE",
+      "zh": "阿特拉织巢"
+    },
+    "BONECHURCH": {
+      "id": 18,
+      "code": "BONECHURCH",
+      "zh": "颓败教堂"
+    },
+    "MOSSTOWN": {
+      "id": 19,
+      "code": "MOSSTOWN",
+      "zh": "苔栖乡"
+    },
+    "LIBRARY": {
+      "id": 20,
+      "code": "LIBRARY",
+      "zh": "低语书库"
+    },
+    "CLOVER": {
+      "id": 21,
+      "code": "CLOVER",
+      "zh": "翠庭"
+    },
+    "UNDERSTORE": {
+      "id": 22,
+      "code": "UNDERSTORE",
+      "zh": "圣堡工厂"
+    },
+    "COG_CORE": {
+      "id": 23,
+      "code": "COG_CORE",
+      "zh": "机枢核心"
+    },
+    "PEAK": {
+      "id": 24,
+      "code": "PEAK",
+      "zh": "雪灵山"
+    },
+    "DUST_MAZE": {
+      "id": 25,
+      "code": "DUST_MAZE",
+      "zh": "迷瘴"
+    },
+    "WARD": {
+      "id": 26,
+      "code": "WARD",
+      "zh": "白愈厅"
+    },
+    "HANG": {
+      "id": 27,
+      "code": "HANG",
+      "zh": "高庭"
+    },
+    "ARBORIUM": {
+      "id": 28,
+      "code": "ARBORIUM",
+      "zh": "忆廊"
+    },
+    "CRADLE": {
+      "id": 29,
+      "code": "CRADLE",
+      "zh": "摇篮圣所"
+    },
+    "PILGRIMS_REST": {
+      "id": 30,
+      "code": "PILGRIMS_REST",
+      "zh": "朝圣者憩所"
+    },
+    "HALFWAY_HOUSE": {
+      "id": 31,
+      "code": "HALFWAY_HOUSE",
+      "zh": "中途酒馆"
+    },
+    "JUDGE_STEPS": {
+      "id": 32,
+      "code": "JUDGE_STEPS",
+      "zh": "风蚀长阶"
+    },
+    "MEMORY": {
+      "id": 33,
+      "code": "MEMORY",
+      "zh": "忆境"
+    },
+    "CRAWLSPACE": {
+      "id": 34,
+      "code": "CRAWLSPACE",
+      "zh": "沙噬虫道"
+    },
+    "WISP": {
+      "id": 35,
+      "code": "WISP",
+      "zh": "火灵竹丛"
+    },
+    "SWAMP": {
+      "id": 36,
+      "code": "SWAMP",
+      "zh": "腐汁泽"
+    },
+    "ABYSS": {
+      "id": 37,
+      "code": "ABYSS",
+      "zh": "深渊"
+    },
+    "AQUEDUCT": {
+      "id": 38,
+      "code": "AQUEDUCT",
+      "zh": "腐殖渠"
+    },
+    "SURFACE": {
+      "id": 39,
+      "code": "SURFACE",
+      "zh": "SURFACE"
+    },
+    "FRONT_GATE": {
+      "id": 40,
+      "code": "FRONT_GATE",
+      "zh": "巨扉圣门"
+    },
+    "CORAL_CAVERNS": {
+      "id": 41,
+      "code": "CORAL_CAVERNS",
+      "zh": "CORAL_CAVERNS"
+    },
+    "KELP_FOREST": {
+      "id": 42,
+      "code": "KELP_FOREST",
+      "zh": "溺亡海渊"
+    },
+    "BAY_FORT": {
+      "id": 43,
+      "code": "BAY_FORT",
+      "zh": "劫掠者堡垒"
+    },
+    "UNDERSEA": {
+      "id": 44,
+      "code": "UNDERSEA",
+      "zh": "地下海"
+    }
+  },
+  "crests": [
+    {
+      "id": "Hunter",
+      "zhName": "猎手",
+      "versions": [
+        "Hunter",
+        "Hunter_v2",
+        "Hunter_v3"
+      ],
+      "totalSlots": 7,
+      "defaultSlots": 4,
+      "lockedSlotsCount": 3,
+      "lockedSlots": [
+        {
+          "index": 4,
+          "type": 0,
+          "typeZh": "红槽（攻击工具）"
+        },
+        {
+          "index": 5,
+          "type": 1,
+          "typeZh": "蓝槽（防御工具）"
+        },
+        {
+          "index": 6,
+          "type": 2,
+          "typeZh": "黄槽（探索工具）"
+        }
+      ]
+    },
+    {
+      "id": "Wanderer",
+      "zhName": "漫游者",
+      "versions": [
+        "Wanderer"
+      ],
+      "totalSlots": 7,
+      "defaultSlots": 4,
+      "lockedSlotsCount": 3,
+      "lockedSlots": [
+        {
+          "index": 2,
+          "type": 1,
+          "typeZh": "蓝槽（防御工具）"
+        },
+        {
+          "index": 3,
+          "type": 1,
+          "typeZh": "蓝槽（防御工具）"
+        },
+        {
+          "index": 4,
+          "type": 2,
+          "typeZh": "黄槽（探索工具）"
+        }
+      ]
+    },
+    {
+      "id": "Reaper",
+      "zhName": "收割者",
+      "versions": [
+        "Reaper"
+      ],
+      "totalSlots": 7,
+      "defaultSlots": 4,
+      "lockedSlotsCount": 3,
+      "lockedSlots": [
+        {
+          "index": 2,
+          "type": 0,
+          "typeZh": "红槽（攻击工具）"
+        },
+        {
+          "index": 3,
+          "type": 1,
+          "typeZh": "蓝槽（防御工具）"
+        },
+        {
+          "index": 5,
+          "type": 2,
+          "typeZh": "黄槽（探索工具）"
+        }
+      ]
+    },
+    {
+      "id": "Warrior",
+      "zhName": "野兽",
+      "versions": [
+        "Warrior"
+      ],
+      "totalSlots": 5,
+      "defaultSlots": 3,
+      "lockedSlotsCount": 2,
+      "lockedSlots": [
+        {
+          "index": 3,
+          "type": 2,
+          "typeZh": "黄槽（探索工具）"
+        },
+        {
+          "index": 4,
+          "type": 2,
+          "typeZh": "黄槽（探索工具）"
+        }
+      ]
+    },
+    {
+      "id": "Witch",
+      "zhName": "女巫",
+      "versions": [
+        "Witch"
+      ],
+      "totalSlots": 6,
+      "defaultSlots": 3,
+      "lockedSlotsCount": 3,
+      "lockedSlots": [
+        {
+          "index": 2,
+          "type": 0,
+          "typeZh": "红槽（攻击工具）"
+        },
+        {
+          "index": 3,
+          "type": 1,
+          "typeZh": "蓝槽（防御工具）"
+        },
+        {
+          "index": 4,
+          "type": 1,
+          "typeZh": "蓝槽（防御工具）"
+        }
+      ]
+    },
+    {
+      "id": "Toolmaster",
+      "zhName": "建筑师",
+      "versions": [
+        "Toolmaster"
+      ],
+      "totalSlots": 7,
+      "defaultSlots": 3,
+      "lockedSlotsCount": 4,
+      "lockedSlots": [
+        {
+          "index": 3,
+          "type": 1,
+          "typeZh": "蓝槽（防御工具）"
+        },
+        {
+          "index": 4,
+          "type": 2,
+          "typeZh": "黄槽（探索工具）"
+        },
+        {
+          "index": 5,
+          "type": 2,
+          "typeZh": "黄槽（探索工具）"
+        },
+        {
+          "index": 6,
+          "type": 1,
+          "typeZh": "蓝槽（防御工具）"
+        }
+      ]
+    },
+    {
+      "id": "Spell",
+      "zhName": "萨满",
+      "versions": [
+        "Spell"
+      ],
+      "totalSlots": 5,
+      "defaultSlots": 3,
+      "lockedSlotsCount": 2,
+      "lockedSlots": [
+        {
+          "index": 3,
+          "type": 1,
+          "typeZh": "蓝槽（防御工具）"
+        },
+        {
+          "index": 4,
+          "type": 1,
+          "typeZh": "蓝槽（防御工具）"
+        }
+      ]
+    },
+    {
+      "id": "Seafarer",
+      "zhName": "远航者",
+      "versions": [
+        "Seafarer",
+        "Seafarer_v2"
+      ],
+      "totalSlots": 7,
+      "defaultSlots": 4,
+      "lockedSlotsCount": 3,
+      "lockedSlots": [
+        {
+          "index": 2,
+          "type": 0,
+          "typeZh": "红槽（攻击工具）"
+        },
+        {
+          "index": 3,
+          "type": 1,
+          "typeZh": "蓝槽（防御工具）"
+        },
+        {
+          "index": 4,
+          "type": 2,
+          "typeZh": "黄槽（探索工具）"
+        }
+      ]
+    }
+  ],
+  "craftmetalSinks": [
+    {
+      "id": "Sting Shard",
+      "zhName": "蜇刺碎片",
+      "source": "深坞·熔炉之女",
+      "tools": [
+        "Sting Shard"
+      ]
+    },
+    {
+      "id": "Lava Charm",
+      "zhName": "熔岩钟",
+      "source": "深坞·熔炉之女",
+      "tools": [
+        "Lava Charm"
+      ]
+    },
+    {
+      "id": "Cogwork Saw",
+      "zhName": "机轮刃",
+      "source": "圣堡工厂·第十二席建筑师",
+      "tools": [
+        "Cogwork Saw"
+      ]
+    },
+    {
+      "id": "Brolly Spike",
+      "zhName": "锯齿环",
+      "source": "圣堡工厂·第十二席建筑师",
+      "tools": [
+        "Brolly Spike"
+      ]
+    },
+    {
+      "id": "Scuttlebrace",
+      "zhName": "迅捷脊锁",
+      "source": "圣堡工厂·第十二席建筑师",
+      "tools": [
+        "Scuttlebrace"
+      ]
+    },
+    {
+      "id": "Cogwork Flier",
+      "zhName": "齿轮蜂",
+      "source": "高庭制作台（Hang_09）",
+      "tools": [
+        "Cogwork Flier"
+      ]
+    },
+    {
+      "id": "Pimpilo",
+      "zhName": "爆燃囊",
+      "source": "火灵竹丛制作台（Wisp_06）",
+      "tools": [
+        "Pimpilo"
+      ]
+    },
+    {
+      "id": "SilkShot",
+      "zhName": "丝弹（三选一修复）",
+      "source": "熔炉之女 / 建筑师 / 雪灵山织巢制作台",
+      "tools": [
+        "WebShot Forge",
+        "WebShot Architect",
+        "WebShot Weaver"
+      ]
+    }
+  ],
+  "simpleKeyDoors": [
+    {
+      "id": "door_crawl",
+      "scene": "Crawl_02",
+      "persistentId": "aspid_sealed_gate_stone",
+      "zhName": "沙噬虫道石门",
+      "zoneZh": "沙噬虫道"
+    },
+    {
+      "id": "door_forge",
+      "scene": "Room_Forge",
+      "persistentId": "dock_sealed_gate",
+      "zhName": "深坞熔炉封印门",
+      "zoneZh": "深坞"
+    },
+    {
+      "id": "door_dust",
+      "scene": "Dust_02",
+      "persistentId": "Prince Cell Door",
+      "zhName": "罪途绿王子牢门",
+      "zoneZh": "罪途"
+    },
+    {
+      "id": "door_hang",
+      "scene": "Hang_06",
+      "persistentId": "bank_door",
+      "zhName": "高庭金库门",
+      "zoneZh": "高庭"
+    },
+    {
+      "id": "door_bay_fort",
+      "scene": "Bay_Fort_08",
+      "persistentId": "bay_simple_key_gate",
+      "zhName": "劫掠者堡垒铁门",
+      "zoneZh": "劫掠者堡垒"
+    }
+  ],
+  "points": [
+    {
+      "id": "locket_world_01",
+      "category": "memory_locket",
+      "sourceType": "world",
+      "mapZone": "HUNTERS_NEST",
+      "zoneZh": "猎者小径",
+      "scene": "Ant_20",
+      "detailTitle": "猎者小径敌笼内拾取",
+      "detailNote": "击破场景中的敌人牢笼后从尸体处拾取",
+      "check": {
+        "type": "scene_bool",
+        "scene": "Ant_20",
+        "id": "Collectable Item Pickup"
+      }
+    },
+    {
+      "id": "locket_world_02",
+      "category": "memory_locket",
+      "sourceType": "world",
+      "mapZone": "ARBORIUM",
+      "zoneZh": "忆廊",
+      "scene": "Arborium_05",
+      "detailTitle": "忆廊探索拾取",
+      "detailNote": "忆廊房间内直接拾取",
+      "check": {
+        "type": "scene_bool",
+        "scene": "Arborium_05",
+        "id": "Collectable Item Pickup"
+      }
+    },
+    {
+      "id": "locket_world_03",
+      "category": "memory_locket",
+      "sourceType": "world",
+      "mapZone": "BAY_FORT",
+      "zoneZh": "劫掠者堡垒",
+      "scene": "Bay_Fort_Sub",
+      "detailTitle": "劫掠者堡垒舰艇拾取",
+      "detailNote": "位于劫掠者堡垒（Bay_Fort_Sub / Bay_Fort_07 共用持久化记录）",
+      "check": {
+        "type": "scene_bool",
+        "scene": "Bay_Fort_Sub",
+        "id": "BayFortMemoryLocket"
+      }
+    },
+    {
+      "id": "locket_world_04",
+      "category": "memory_locket",
+      "sourceType": "world",
+      "mapZone": "BELLTOWN",
+      "zoneZh": "钟心镇",
+      "scene": "Belltown",
+      "detailTitle": "钟心镇探索拾取",
+      "detailNote": "钟心镇区域内拾取点",
+      "check": {
+        "type": "scene_bool",
+        "scene": "Belltown",
+        "id": "Collectable Item Pickup"
+      }
+    },
+    {
+      "id": "locket_world_05",
+      "category": "memory_locket",
+      "sourceType": "world",
+      "mapZone": "CITY_OF_SONG",
+      "zoneZh": "圣堡",
+      "scene": "Bellway_City",
+      "detailTitle": "圣堡钟道探索拾取",
+      "detailNote": "圣堡钟道房间内拾取点",
+      "check": {
+        "type": "scene_bool",
+        "scene": "Bellway_City",
+        "id": "Collectable Item Pickup"
+      }
+    },
+    {
+      "id": "locket_world_06",
+      "category": "memory_locket",
+      "sourceType": "world",
+      "mapZone": "PATH_OF_BONE",
+      "zoneZh": "髓骨洞窟",
+      "scene": "Bone_18",
+      "detailTitle": "髓骨洞窟战斗房拾取",
+      "detailNote": "髓骨洞窟战斗场景奖励拾取点",
+      "check": {
+        "type": "scene_bool",
+        "scene": "Bone_18",
+        "id": "Collectable Item Pickup"
+      }
+    },
+    {
+      "id": "locket_world_07",
+      "category": "memory_locket",
+      "sourceType": "world",
+      "mapZone": "WILDS",
+      "zoneZh": "远野",
+      "scene": "Bone_East_25",
+      "detailTitle": "远野探索拾取",
+      "detailNote": "远野区域内拾取点",
+      "check": {
+        "type": "scene_bool",
+        "scene": "Bone_East_25",
+        "id": "Collectable Item Pickup"
+      }
+    },
+    {
+      "id": "locket_world_08",
+      "category": "memory_locket",
+      "sourceType": "world",
+      "mapZone": "JUDGE_STEPS",
+      "zoneZh": "风蚀长阶",
+      "scene": "Coral_02",
+      "detailTitle": "风蚀长阶探索拾取",
+      "detailNote": "风蚀长阶区域内拾取点",
+      "check": {
+        "type": "scene_bool",
+        "scene": "Coral_02",
+        "id": "Collectable Item Pickup (1)"
+      }
+    },
+    {
+      "id": "locket_world_09",
+      "category": "memory_locket",
+      "sourceType": "world",
+      "mapZone": "RED_CORAL_GORGE",
+      "zoneZh": "卡拉卡沙川",
+      "scene": "Coral_23",
+      "detailTitle": "卡拉卡沙川探索拾取",
+      "detailNote": "卡拉卡沙川区域内拾取点",
+      "check": {
+        "type": "scene_bool",
+        "scene": "Coral_23",
+        "id": "Collectable Item Pickup"
+      }
+    },
+    {
+      "id": "locket_world_10",
+      "category": "memory_locket",
+      "sourceType": "world",
+      "mapZone": "CRAWLSPACE",
+      "zoneZh": "沙噬虫道",
+      "scene": "Crawl_09",
+      "detailTitle": "沙噬虫道探索拾取",
+      "detailNote": "沙噬虫道区域内拾取点",
+      "check": {
+        "type": "scene_bool",
+        "scene": "Crawl_09",
+        "id": "Collectable Item Pickup"
+      }
+    },
+    {
+      "id": "locket_world_11",
+      "category": "memory_locket",
+      "sourceType": "world",
+      "mapZone": "DOCKS",
+      "zoneZh": "深坞",
+      "scene": "Dock_13",
+      "detailTitle": "深坞探索拾取",
+      "detailNote": "深坞区域内拾取点",
+      "check": {
+        "type": "scene_bool",
+        "scene": "Dock_13",
+        "id": "Collectable Item Pickup"
+      }
+    },
+    {
+      "id": "locket_world_12",
+      "category": "memory_locket",
+      "sourceType": "world",
+      "mapZone": "GREYMOOR",
+      "zoneZh": "灰沼",
+      "scene": "Greymoor_16",
+      "detailTitle": "灰沼探索拾取",
+      "detailNote": "灰沼区域内拾取点",
+      "check": {
+        "type": "scene_bool",
+        "scene": "Greymoor_16",
+        "id": "Collectable Item Pickup"
+      }
+    },
+    {
+      "id": "locket_world_13",
+      "category": "memory_locket",
+      "sourceType": "world",
+      "mapZone": "GREYMOOR",
+      "zoneZh": "灰沼",
+      "scene": "Halfway_01",
+      "detailTitle": "中途酒馆探索拾取",
+      "detailNote": "灰沼·中途酒馆内拾取点",
+      "check": {
+        "type": "scene_bool",
+        "scene": "Halfway_01",
+        "id": "Collectable Item Pickup"
+      }
+    },
+    {
+      "id": "locket_world_14",
+      "category": "memory_locket",
+      "sourceType": "world",
+      "mapZone": "LIBRARY",
+      "zoneZh": "低语书库",
+      "scene": "Library_08",
+      "detailTitle": "低语书库探索拾取",
+      "detailNote": "低语书库区域内拾取点",
+      "check": {
+        "type": "scene_bool",
+        "scene": "Library_08",
+        "id": "Collectable Item Pickup"
+      }
+    },
+    {
+      "id": "locket_world_15",
+      "category": "memory_locket",
+      "sourceType": "world",
+      "mapZone": "SWAMP",
+      "zoneZh": "腐汁泽",
+      "scene": "Shadow_20",
+      "detailTitle": "腐汁泽探索拾取",
+      "detailNote": "腐汁泽区域内拾取点",
+      "check": {
+        "type": "scene_bool",
+        "scene": "Shadow_20",
+        "id": "Collectable Item Pickup"
+      }
+    },
+    {
+      "id": "locket_world_16",
+      "category": "memory_locket",
+      "sourceType": "world",
+      "mapZone": "SWAMP",
+      "zoneZh": "腐汁泽",
+      "scene": "Shadow_27",
+      "detailTitle": "腐汁泽吊袋尸体拾取",
+      "detailNote": "击破悬挂袋子后拾取（Sack Corpse Pickup）",
+      "check": {
+        "type": "scene_bool",
+        "scene": "Shadow_27",
+        "id": "Sack Corpse Pickup"
+      }
+    },
+    {
+      "id": "locket_world_17",
+      "category": "memory_locket",
+      "sourceType": "world",
+      "mapZone": "THE_SLAB",
+      "zoneZh": "罪石牢狱",
+      "scene": "Slab_Cell_Quiet",
+      "detailTitle": "罪石牢狱静室拾取",
+      "detailNote": "罪石牢狱房间内拾取点",
+      "check": {
+        "type": "scene_bool",
+        "scene": "Slab_Cell_Quiet",
+        "id": "Collectable Item Pickup"
+      }
+    },
+    {
+      "id": "locket_world_18",
+      "category": "memory_locket",
+      "sourceType": "world",
+      "mapZone": "UNDERSTORE",
+      "zoneZh": "圣堡工厂",
+      "scene": "Under_08",
+      "detailTitle": "圣堡工厂探索拾取",
+      "detailNote": "圣堡工厂区域内拾取点",
+      "check": {
+        "type": "scene_bool",
+        "scene": "Under_08",
+        "id": "Collectable Item Pickup"
+      }
+    },
+    {
+      "id": "locket_shop_belltown",
+      "category": "memory_locket",
+      "sourceType": "shop",
+      "mapZone": "BELLTOWN",
+      "zoneZh": "钟心镇",
+      "scene": "Belltown",
+      "detailTitle": "钟心镇商店（芙蕾）购买",
+      "detailNote": "在钟心镇商贩芙蕾处购买",
+      "check": {
+        "type": "pd_bool",
+        "field": "PurchasedBelltownMemoryLocket"
+      }
+    },
+    {
+      "id": "locket_shop_pilgrims",
+      "category": "memory_locket",
+      "sourceType": "shop",
+      "mapZone": "WILDS",
+      "zoneZh": "远野",
+      "scene": "Bone_East_10_Room",
+      "detailTitle": "朝圣者憩所商店（莫特）购买",
+      "detailNote": "在远野·朝圣者憩所莫特处购买（若店铺关闭可于风蚀长阶格林德尔处补买）",
+      "check": {
+        "type": "pd_bool",
+        "field": "PurchasedPilgrimsRestMemoryLocket"
+      }
+    },
+    {
+      "id": "locket_shop_bay",
+      "category": "memory_locket",
+      "sourceType": "shop",
+      "mapZone": "PHARLOOM_BAY",
+      "zoneZh": "纺络湾",
+      "scene": "Bay_Shop",
+      "detailTitle": "纺络湾商店（斯葵）购买",
+      "detailNote": "在纺络湾商贩斯葵处购买（v1.1 纺络湾）",
+      "check": {
+        "type": "pd_bool",
+        "field": "PurchasedBayMemoryLocket"
+      }
+    },
+    {
+      "id": "locket_quest_rock_rollers",
+      "category": "memory_locket",
+      "sourceType": "quest_npc",
+      "mapZone": "PATH_OF_BONE",
+      "zoneZh": "髓骨洞窟",
+      "scene": "Bone_10",
+      "detailTitle": "许愿任务《爆燃燧甲虫》奖励",
+      "detailNote": "完成《爆燃燧甲虫》获得；若进入第三幕前未完成，可在髓骨洞窟 Bone_10 地面兜底拾取",
+      "check": {
+        "type": "any",
+        "conditions": [
+          {
+            "type": "quest_completed",
+            "quest": "Rock Rollers"
+          },
+          {
+            "type": "scene_bool",
+            "scene": "Bone_10",
+            "id": "Collectable Item Pickup Locket"
+          }
+        ]
+      }
+    },
+    {
+      "id": "locket_quest_bay_linecaster",
+      "category": "memory_locket",
+      "sourceType": "quest_npc",
+      "mapZone": "PHARLOOM_BAY",
+      "zoneZh": "纺络湾",
+      "scene": "Bay_01",
+      "detailTitle": "许愿任务《捕捞者仪式》奖励",
+      "detailNote": "完成纺络湾任务《捕捞者仪式》获得（v1.1 纺络湾）",
+      "check": {
+        "type": "quest_completed",
+        "quest": "Bay Linecaster"
+      }
+    },
+    {
+      "id": "mask_world_01",
+      "category": "mask_shard",
+      "sourceType": "world",
+      "mapZone": "WILDS",
+      "zoneZh": "远野",
+      "scene": "Bone_East_20",
+      "detailTitle": "远野探索拾取",
+      "detailNote": "远野房间内面具碎片",
+      "check": {
+        "type": "scene_bool",
+        "scene": "Bone_East_20",
+        "id": "Heart Piece"
+      }
+    },
+    {
+      "id": "mask_world_02",
+      "category": "mask_shard",
+      "sourceType": "world",
+      "mapZone": "WILDS",
+      "zoneZh": "远野",
+      "scene": "Bone_East_LavaChallenge",
+      "detailTitle": "远野岩浆挑战拾取",
+      "detailNote": "完成远野岩浆攀爬挑战后拾取",
+      "check": {
+        "type": "scene_bool",
+        "scene": "Bone_East_LavaChallenge",
+        "id": "Heart Piece (1)"
+      }
+    },
+    {
+      "id": "mask_world_03",
+      "category": "mask_shard",
+      "sourceType": "world",
+      "mapZone": "JUDGE_STEPS",
+      "zoneZh": "风蚀长阶",
+      "scene": "Coral_19b",
+      "detailTitle": "风蚀长阶探索拾取",
+      "detailNote": "风蚀长阶区域内面具碎片",
+      "check": {
+        "type": "scene_bool",
+        "scene": "Coral_19b",
+        "id": "Heart Piece"
+      }
+    },
+    {
+      "id": "mask_world_04",
+      "category": "mask_shard",
+      "sourceType": "world",
+      "mapZone": "CRAWLSPACE",
+      "zoneZh": "沙噬虫道",
+      "scene": "Crawl_02",
+      "detailTitle": "沙噬虫道探索拾取",
+      "detailNote": "沙噬虫道区域内面具碎片",
+      "check": {
+        "type": "scene_bool",
+        "scene": "Crawl_02",
+        "id": "Heart Piece"
+      }
+    },
+    {
+      "id": "mask_world_05",
+      "category": "mask_shard",
+      "sourceType": "world",
+      "mapZone": "DOCKS",
+      "zoneZh": "深坞",
+      "scene": "Dock_08",
+      "detailTitle": "深坞探索拾取",
+      "detailNote": "深坞区域内面具碎片",
+      "check": {
+        "type": "scene_bool",
+        "scene": "Dock_08",
+        "id": "Heart Piece"
+      }
+    },
+    {
+      "id": "mask_world_06",
+      "category": "mask_shard",
+      "sourceType": "world",
+      "mapZone": "LIBRARY",
+      "zoneZh": "低语书库",
+      "scene": "Library_05",
+      "detailTitle": "低语书库探索拾取",
+      "detailNote": "低语书库玻璃罩房间内面具碎片",
+      "check": {
+        "type": "scene_bool",
+        "scene": "Library_05",
+        "id": "Heart Piece"
+      }
+    },
+    {
+      "id": "mask_world_07",
+      "category": "mask_shard",
+      "sourceType": "world",
+      "mapZone": "PEAK",
+      "zoneZh": "雪灵山",
+      "scene": "Peak_04c",
+      "detailTitle": "雪灵山探索拾取（下层）",
+      "detailNote": "雪灵山 Peak_04c 面具碎片",
+      "check": {
+        "type": "scene_bool",
+        "scene": "Peak_04c",
+        "id": "Heart Piece"
+      }
+    },
+    {
+      "id": "mask_world_08",
+      "category": "mask_shard",
+      "sourceType": "world",
+      "mapZone": "PEAK",
+      "zoneZh": "雪灵山",
+      "scene": "Peak_06",
+      "detailTitle": "雪灵山探索拾取（上层）",
+      "detailNote": "雪灵山 Peak_06 面具碎片",
+      "check": {
+        "type": "scene_bool",
+        "scene": "Peak_06",
+        "id": "Heart Piece"
+      }
+    },
+    {
+      "id": "mask_world_09",
+      "category": "mask_shard",
+      "sourceType": "world",
+      "mapZone": "SWAMP",
+      "zoneZh": "腐汁泽",
+      "scene": "Shadow_13",
+      "detailTitle": "腐汁泽探索拾取",
+      "detailNote": "腐汁泽区域内面具碎片",
+      "check": {
+        "type": "scene_bool",
+        "scene": "Shadow_13",
+        "id": "Heart Piece"
+      }
+    },
+    {
+      "id": "mask_world_10",
+      "category": "mask_shard",
+      "sourceType": "world",
+      "mapZone": "SHELLWOOD_THICKET",
+      "zoneZh": "壳木林",
+      "scene": "Shellwood_14",
+      "detailTitle": "壳木林探索拾取",
+      "detailNote": "壳木林区域内面具碎片",
+      "check": {
+        "type": "scene_bool",
+        "scene": "Shellwood_14",
+        "id": "Heart Piece"
+      }
+    },
+    {
+      "id": "mask_world_11",
+      "category": "mask_shard",
+      "sourceType": "world",
+      "mapZone": "THE_SLAB",
+      "zoneZh": "罪石牢狱",
+      "scene": "Slab_17",
+      "detailTitle": "罪石牢狱吊笼拾取",
+      "detailNote": "罪石牢狱吊笼内面具碎片",
+      "check": {
+        "type": "scene_bool",
+        "scene": "Slab_17",
+        "id": "Heart Piece"
+      }
+    },
+    {
+      "id": "mask_world_12",
+      "category": "mask_shard",
+      "sourceType": "world",
+      "mapZone": "CITY_OF_SONG",
+      "zoneZh": "圣堡",
+      "scene": "Song_09",
+      "detailTitle": "圣堡探索拾取",
+      "detailNote": "圣堡区域内面具碎片",
+      "check": {
+        "type": "scene_bool",
+        "scene": "Song_09",
+        "id": "Heart Piece"
+      }
+    },
+    {
+      "id": "mask_world_13",
+      "category": "mask_shard",
+      "sourceType": "world",
+      "mapZone": "WEAVER_SHRINE",
+      "zoneZh": "阿特拉织巢",
+      "scene": "Weave_05b",
+      "detailTitle": "阿特拉织巢探索拾取",
+      "detailNote": "阿特拉织巢区域内面具碎片",
+      "check": {
+        "type": "scene_bool",
+        "scene": "Weave_05b",
+        "id": "Heart Piece"
+      }
+    },
+    {
+      "id": "mask_world_14",
+      "category": "mask_shard",
+      "sourceType": "world",
+      "mapZone": "WISP",
+      "zoneZh": "火灵竹丛",
+      "scene": "Wisp_07",
+      "detailTitle": "火灵竹丛探索拾取",
+      "detailNote": "火灵竹丛区域内面具碎片",
+      "check": {
+        "type": "scene_bool",
+        "scene": "Wisp_07",
+        "id": "Heart Piece"
+      }
+    },
+    {
+      "id": "mask_shop_bonetown",
+      "category": "mask_shard",
+      "sourceType": "shop",
+      "mapZone": "BONETOWN",
+      "zoneZh": "骸底镇",
+      "scene": "Bonetown",
+      "detailTitle": "骸底镇商店（佩珀）购买",
+      "detailNote": "在骸底镇商贩佩珀处购买（若离去可于风蚀长阶格林德尔处补买）",
+      "check": {
+        "type": "pd_bool",
+        "field": "PurchasedBonebottomHeartPiece"
+      }
+    },
+    {
+      "id": "mask_shop_enclave",
+      "category": "mask_shard",
+      "sourceType": "shop",
+      "mapZone": "CITY_OF_SONG",
+      "zoneZh": "圣堡",
+      "scene": "Song_Enclave",
+      "detailTitle": "圣歌盟地商店（朱比拉娜）购买",
+      "detailNote": "解救朱比拉娜后在圣堡·圣歌盟地购买",
+      "check": {
+        "type": "pd_bool",
+        "field": "MerchantEnclaveShellFragment"
+      }
+    },
+    {
+      "id": "mask_quest_beastfly",
+      "category": "mask_shard",
+      "sourceType": "quest_npc",
+      "mapZone": "BELLTOWN",
+      "zoneZh": "钟心镇",
+      "scene": "Belltown",
+      "detailTitle": "许愿任务《残暴的兽蝇》奖励",
+      "detailNote": "在钟心镇祈愿墙接取并完成《残暴的兽蝇》",
+      "check": {
+        "type": "quest_completed",
+        "quest": "Beastfly Hunt"
+      }
+    },
+    {
+      "id": "mask_quest_ant_trapper",
+      "category": "mask_shard",
+      "sourceType": "quest_npc",
+      "mapZone": "BELLTOWN",
+      "zoneZh": "钟心镇",
+      "scene": "Belltown",
+      "detailTitle": "许愿任务《隐秘猎手》奖励",
+      "detailNote": "在钟心镇祈愿墙接取并完成《隐秘猎手》",
+      "check": {
+        "type": "quest_completed",
+        "quest": "Ant Trapper"
+      }
+    },
+    {
+      "id": "mask_quest_thread_cores",
+      "category": "mask_shard",
+      "sourceType": "quest_npc",
+      "mapZone": "CITY_OF_SONG",
+      "zoneZh": "圣堡",
+      "scene": "Song_Enclave",
+      "detailTitle": "许愿任务《暗蚀之心》奖励",
+      "detailNote": "在圣堡·圣歌盟地祈愿墙接取并完成《暗蚀之心》",
+      "check": {
+        "type": "quest_completed",
+        "quest": "Destroy Thread Cores"
+      }
+    },
+    {
+      "id": "mask_quest_sprintmaster",
+      "category": "mask_shard",
+      "sourceType": "quest_npc",
+      "mapZone": "WILDS",
+      "zoneZh": "远野",
+      "scene": "Bone_East_20",
+      "detailTitle": "许愿任务《纺络竞速冠军》奖励",
+      "detailNote": "在远野完成竞速挑战任务《纺络竞速冠军》",
+      "check": {
+        "type": "quest_completed",
+        "quest": "Sprintmaster Race"
+      }
+    },
+    {
+      "id": "spool_world_01",
+      "category": "spool_fragment",
+      "sourceType": "world",
+      "mapZone": "ARBORIUM",
+      "zoneZh": "忆廊",
+      "scene": "Arborium_09",
+      "detailTitle": "忆廊探索拾取",
+      "detailNote": "忆廊区域内灵丝轴碎片",
+      "check": {
+        "type": "scene_bool",
+        "scene": "Arborium_09",
+        "id": "Silk Spool"
+      }
+    },
+    {
+      "id": "spool_world_02",
+      "category": "spool_fragment",
+      "sourceType": "world",
+      "mapZone": "BONETOWN",
+      "zoneZh": "骸底镇",
+      "scene": "Bone_11b",
+      "detailTitle": "骸底镇上方探索拾取",
+      "detailNote": "骸底镇上方区域灵丝轴碎片",
+      "check": {
+        "type": "scene_bool",
+        "scene": "Bone_11b",
+        "id": "Silk Spool"
+      }
+    },
+    {
+      "id": "spool_world_03",
+      "category": "spool_fragment",
+      "sourceType": "world",
+      "mapZone": "DOCKS",
+      "zoneZh": "深坞",
+      "scene": "Bone_East_13",
+      "detailTitle": "深坞探索拾取（东侧）",
+      "detailNote": "深坞 Bone_East_13 灵丝轴碎片",
+      "check": {
+        "type": "scene_bool",
+        "scene": "Bone_East_13",
+        "id": "Silk Spool"
+      }
+    },
+    {
+      "id": "spool_world_04",
+      "category": "spool_fragment",
+      "sourceType": "world",
+      "mapZone": "COG_CORE",
+      "zoneZh": "机枢核心",
+      "scene": "Cog_07",
+      "detailTitle": "机枢核心探索拾取",
+      "detailNote": "机枢核心区域内灵丝轴碎片",
+      "check": {
+        "type": "scene_bool",
+        "scene": "Cog_07",
+        "id": "Silk Spool"
+      }
+    },
+    {
+      "id": "spool_world_05",
+      "category": "spool_fragment",
+      "sourceType": "world",
+      "mapZone": "DOCKS",
+      "zoneZh": "深坞",
+      "scene": "Dock_03c",
+      "detailTitle": "深坞探索拾取（下层）",
+      "detailNote": "深坞 Dock_03c 灵丝轴碎片",
+      "check": {
+        "type": "scene_bool",
+        "scene": "Dock_03c",
+        "id": "Silk Spool"
+      }
+    },
+    {
+      "id": "spool_world_06",
+      "category": "spool_fragment",
+      "sourceType": "world",
+      "mapZone": "GREYMOOR",
+      "zoneZh": "灰沼",
+      "scene": "Greymoor_02",
+      "detailTitle": "灰沼探索拾取",
+      "detailNote": "灰沼区域内灵丝轴碎片",
+      "check": {
+        "type": "scene_bool",
+        "scene": "Greymoor_02",
+        "id": "Silk Spool"
+      }
+    },
+    {
+      "id": "spool_world_07",
+      "category": "spool_fragment",
+      "sourceType": "world",
+      "mapZone": "HANG",
+      "zoneZh": "高庭",
+      "scene": "Hang_03_top",
+      "detailTitle": "高庭顶层探索拾取",
+      "detailNote": "高庭 Hang_03_top 灵丝轴碎片",
+      "check": {
+        "type": "scene_bool",
+        "scene": "Hang_03_top",
+        "id": "Silk Spool"
+      }
+    },
+    {
+      "id": "spool_world_08",
+      "category": "spool_fragment",
+      "sourceType": "world",
+      "mapZone": "UNDERSTORE",
+      "zoneZh": "圣堡工厂",
+      "scene": "Library_11b",
+      "detailTitle": "圣堡工厂探索拾取（连接廊道）",
+      "detailNote": "圣堡工厂 Library_11b 灵丝轴碎片",
+      "check": {
+        "type": "scene_bool",
+        "scene": "Library_11b",
+        "id": "Silk Spool"
+      }
+    },
+    {
+      "id": "spool_world_09",
+      "category": "spool_fragment",
+      "sourceType": "world",
+      "mapZone": "PEAK",
+      "zoneZh": "雪灵山",
+      "scene": "Peak_01",
+      "detailTitle": "雪灵山入口探索拾取",
+      "detailNote": "雪灵山 Peak_01 灵丝轴碎片",
+      "check": {
+        "type": "scene_bool",
+        "scene": "Peak_01",
+        "id": "Silk Spool"
+      }
+    },
+    {
+      "id": "spool_world_10",
+      "category": "spool_fragment",
+      "sourceType": "world",
+      "mapZone": "FRONT_GATE",
+      "zoneZh": "巨扉圣门",
+      "scene": "Song_19_entrance",
+      "detailTitle": "巨扉圣门探索拾取",
+      "detailNote": "巨扉圣门入口处灵丝轴碎片",
+      "check": {
+        "type": "scene_bool",
+        "scene": "Song_19_entrance",
+        "id": "Silk Spool"
+      }
+    },
+    {
+      "id": "spool_world_11",
+      "category": "spool_fragment",
+      "sourceType": "world",
+      "mapZone": "UNDERSTORE",
+      "zoneZh": "圣堡工厂",
+      "scene": "Under_10",
+      "detailTitle": "圣堡工厂探索拾取",
+      "detailNote": "圣堡工厂 Under_10 灵丝轴碎片",
+      "check": {
+        "type": "scene_bool",
+        "scene": "Under_10",
+        "id": "Silk Spool"
+      }
+    },
+    {
+      "id": "spool_world_12",
+      "category": "spool_fragment",
+      "sourceType": "world",
+      "mapZone": "WARD",
+      "zoneZh": "白愈厅",
+      "scene": "Ward_01",
+      "detailTitle": "白愈厅探索拾取",
+      "detailNote": "白愈厅 Ward_01 灵丝轴碎片",
+      "check": {
+        "type": "scene_bool",
+        "scene": "Ward_01",
+        "id": "Silk Spool"
+      }
+    },
+    {
+      "id": "spool_world_13",
+      "category": "spool_fragment",
+      "sourceType": "world",
+      "mapZone": "WEAVER_SHRINE",
+      "zoneZh": "阿特拉织巢",
+      "scene": "Weave_11",
+      "detailTitle": "阿特拉织巢探索拾取",
+      "detailNote": "阿特拉织巢 Weave_11 灵丝轴碎片",
+      "check": {
+        "type": "scene_bool",
+        "scene": "Weave_11",
+        "id": "Silk Spool"
+      }
+    },
+    {
+      "id": "spool_shop_belltown",
+      "category": "spool_fragment",
+      "sourceType": "shop",
+      "mapZone": "BELLTOWN",
+      "zoneZh": "钟心镇",
+      "scene": "Belltown",
+      "detailTitle": "钟心镇商店（芙蕾）购买",
+      "detailNote": "在钟心镇商贩芙蕾处购买",
+      "check": {
+        "type": "pd_bool",
+        "field": "PurchasedBelltownSpoolSegment"
+      }
+    },
+    {
+      "id": "spool_shop_enclave",
+      "category": "spool_fragment",
+      "sourceType": "shop",
+      "mapZone": "CITY_OF_SONG",
+      "zoneZh": "圣堡",
+      "scene": "Song_Enclave",
+      "detailTitle": "圣歌盟地商店（朱比拉娜）购买",
+      "detailNote": "在圣堡·圣歌盟地朱比拉娜处购买",
+      "check": {
+        "type": "pd_bool",
+        "field": "MerchantEnclaveSpoolPiece"
+      }
+    },
+    {
+      "id": "spool_shop_grindle",
+      "category": "spool_fragment",
+      "sourceType": "shop",
+      "mapZone": "JUDGE_STEPS",
+      "zoneZh": "风蚀长阶",
+      "scene": "Coral_42",
+      "detailTitle": "风蚀长阶商店（格林德尔）购买",
+      "detailNote": "在风蚀长阶格林德尔商店购买",
+      "check": {
+        "type": "pd_bool",
+        "field": "purchasedGrindleSpoolPiece"
+      }
+    },
+    {
+      "id": "spool_npc_caravan_judge",
+      "category": "spool_fragment",
+      "sourceType": "quest_npc",
+      "mapZone": "JUDGE_STEPS",
+      "zoneZh": "风蚀长阶",
+      "scene": "Coral_Judge_Arena",
+      "detailTitle": "跳蚤商队首领奖励（风蚀长阶）",
+      "detailNote": "跳蚤商队迁至风蚀长阶后与商队首领对话领取",
+      "check": {
+        "type": "pd_bool",
+        "field": "MetCaravanTroupeLeaderJudge"
+      }
+    },
+    {
+      "id": "spool_quest_save_sherma",
+      "category": "spool_fragment",
+      "sourceType": "quest_npc",
+      "mapZone": "WARD",
+      "zoneZh": "白愈厅",
+      "scene": "Ward_09",
+      "detailTitle": "许愿任务《愈伤良方》奖励（解救谢尔玛）",
+      "detailNote": "在白愈厅 Ward_09 解救谢尔玛并完成《愈伤良方》",
+      "check": {
+        "type": "quest_completed",
+        "quest": "Save Sherma"
+      }
+    },
+    {
+      "id": "metal_world_01",
+      "category": "craftmetal",
+      "sourceType": "world",
+      "mapZone": "AQUEDUCT",
+      "zoneZh": "腐殖渠",
+      "scene": "Aqueduct_05",
+      "detailTitle": "腐殖渠矿脉拾取",
+      "detailNote": "击碎腐殖渠中的制造金属矿脉后拾取",
+      "check": {
+        "type": "scene_bool",
+        "scene": "Aqueduct_05",
+        "id": "Collectable Item Pickup - Tool Metal"
+      }
+    },
+    {
+      "id": "metal_world_02",
+      "category": "craftmetal",
+      "sourceType": "world",
+      "mapZone": "PATH_OF_BONE",
+      "zoneZh": "髓骨洞窟",
+      "scene": "Bone_07",
+      "detailTitle": "髓骨洞窟爆破矿脉拾取",
+      "detailNote": "髓骨洞窟 Bone_07 爆破矿脉后拾取",
+      "check": {
+        "type": "scene_bool",
+        "scene": "Bone_07",
+        "id": "Collectable Item Pickup - Tool Metal"
+      }
+    },
+    {
+      "id": "metal_world_03",
+      "category": "craftmetal",
+      "sourceType": "world",
+      "mapZone": "JUDGE_STEPS",
+      "zoneZh": "风蚀长阶",
+      "scene": "Coral_32",
+      "detailTitle": "风蚀长阶矿脉拾取",
+      "detailNote": "风蚀长阶 Coral_32 矿脉拾取",
+      "check": {
+        "type": "scene_bool",
+        "scene": "Coral_32",
+        "id": "Collectable Item Pickup - Tool Metal"
+      }
+    },
+    {
+      "id": "metal_world_04",
+      "category": "craftmetal",
+      "sourceType": "world",
+      "mapZone": "DOCKS",
+      "zoneZh": "深坞",
+      "scene": "Dock_03",
+      "detailTitle": "深坞宝箱拾取",
+      "detailNote": "深坞 Dock_03 宝箱内拾取",
+      "check": {
+        "type": "scene_bool",
+        "scene": "Dock_03",
+        "id": "Collectable Item Pickup"
+      }
+    },
+    {
+      "id": "metal_world_05",
+      "category": "craftmetal",
+      "sourceType": "world",
+      "mapZone": "UNDERSTORE",
+      "zoneZh": "圣堡工厂",
+      "scene": "Under_19b",
+      "detailTitle": "圣堡工厂矿脉拾取",
+      "detailNote": "圣堡工厂 Under_19b 矿脉拾取",
+      "check": {
+        "type": "scene_bool",
+        "scene": "Under_19b",
+        "id": "Collectable Item Pickup - Tool Metal"
+      }
+    },
+    {
+      "id": "metal_world_06",
+      "category": "craftmetal",
+      "sourceType": "world",
+      "mapZone": "WISP",
+      "zoneZh": "火灵竹丛",
+      "scene": "Wisp_05",
+      "detailTitle": "火灵竹丛矿脉拾取",
+      "detailNote": "火灵竹丛 Wisp_05 推车矿脉拾取",
+      "check": {
+        "type": "scene_bool",
+        "scene": "Wisp_05",
+        "id": "Collectable Item Pickup - Tool Metal"
+      }
+    },
+    {
+      "id": "metal_shop_bonetown",
+      "category": "craftmetal",
+      "sourceType": "shop",
+      "mapZone": "BONETOWN",
+      "zoneZh": "骸底镇",
+      "scene": "Bonetown",
+      "detailTitle": "骸底镇商店（佩珀）购买",
+      "detailNote": "在骸底镇商贩佩珀处购买（若离去可于风蚀长阶格林德尔处补买）",
+      "check": {
+        "type": "pd_bool",
+        "field": "PurchasedBonebottomToolMetal"
+      }
+    },
+    {
+      "id": "metal_shop_enclave",
+      "category": "craftmetal",
+      "sourceType": "shop",
+      "mapZone": "CITY_OF_SONG",
+      "zoneZh": "圣堡",
+      "scene": "Song_Enclave",
+      "detailTitle": "圣歌盟地商店（朱比拉娜）购买",
+      "detailNote": "在圣堡·圣歌盟地朱比拉娜处购买",
+      "check": {
+        "type": "pd_bool",
+        "field": "MerchantEnclaveToolMetal"
+      }
+    },
+    {
+      "id": "oil_world_library",
+      "category": "pale_oil",
+      "sourceType": "world",
+      "mapZone": "LIBRARY",
+      "zoneZh": "低语书库",
+      "scene": "Library_03",
+      "detailTitle": "低语书库探索拾取",
+      "detailNote": "低语书库 Library_03 拾取",
+      "check": {
+        "type": "scene_bool",
+        "scene": "Library_03",
+        "id": "Collectable Item Pickup"
+      }
+    },
+    {
+      "id": "oil_world_festival",
+      "category": "pale_oil",
+      "sourceType": "quest_npc",
+      "mapZone": "AQUEDUCT",
+      "zoneZh": "腐殖渠",
+      "scene": "Aqueduct_05_festival",
+      "detailTitle": "跳蚤节终极奖励",
+      "detailNote": "腐殖渠跳蚤节完成全部挑战击破彩罐获得",
+      "check": {
+        "type": "scene_bool",
+        "scene": "Aqueduct_05_festival",
+        "id": "Collectable Item Pickup Reward 3"
+      }
+    },
+    {
+      "id": "oil_quest_gourmand",
+      "category": "pale_oil",
+      "sourceType": "quest_npc",
+      "mapZone": "CITY_OF_SONG",
+      "zoneZh": "圣堡",
+      "scene": "Song_Enclave",
+      "detailTitle": "许愿任务《纺络珍馐》奖励",
+      "detailNote": "完成圣堡《纺络珍馐》任务获得",
+      "check": {
+        "type": "quest_completed",
+        "quest": "Great Gourmand"
+      }
+    },
+    {
+      "id": "key_world_bellshrine",
+      "category": "simple_key",
+      "sourceType": "world",
+      "mapZone": "JUDGE_STEPS",
+      "zoneZh": "风蚀长阶",
+      "scene": "Bellshrine_Coral",
+      "detailTitle": "风蚀长阶钟祠拾取",
+      "detailNote": "风蚀长阶钟祠房间内拾取",
+      "check": {
+        "type": "scene_bool",
+        "scene": "Bellshrine_Coral",
+        "id": "Collectable Item Pickup"
+      }
+    },
+    {
+      "id": "key_world_dust",
+      "category": "simple_key",
+      "sourceType": "world",
+      "mapZone": "DUSTPENS",
+      "zoneZh": "罪途",
+      "scene": "Dust_06",
+      "detailTitle": "罪途囚笼看守拾取",
+      "detailNote": "罪途 Dust_06 击倒看守后拾取",
+      "check": {
+        "type": "any",
+        "conditions": [
+          {
+            "type": "pd_bool",
+            "field": "CollectedDustCageKey"
+          },
+          {
+            "type": "scene_bool",
+            "scene": "Dust_06",
+            "id": "Collectable Item SimpleKey"
+          }
+        ]
+      }
+    },
+    {
+      "id": "key_shop_bonetown",
+      "category": "simple_key",
+      "sourceType": "shop",
+      "mapZone": "BONETOWN",
+      "zoneZh": "骸底镇",
+      "scene": "Bonetown",
+      "detailTitle": "骸底镇商店（佩珀）购买",
+      "detailNote": "在骸底镇商贩佩珀处购买（若离去可于风蚀长阶格林德尔处补买）",
+      "check": {
+        "type": "pd_bool",
+        "field": "PurchasedBonebottomFaithToken"
+      }
+    },
+    {
+      "id": "key_shop_enclave",
+      "category": "simple_key",
+      "sourceType": "shop",
+      "mapZone": "CITY_OF_SONG",
+      "zoneZh": "圣堡",
+      "scene": "Song_Enclave",
+      "detailTitle": "圣歌盟地商店（朱比拉娜）购买",
+      "detailNote": "在圣堡·圣歌盟地朱比拉娜处购买",
+      "check": {
+        "type": "pd_bool",
+        "field": "MerchantEnclaveSimpleKey"
+      }
+    },
+    {
+      "id": "key_shop_bay",
+      "category": "simple_key",
+      "sourceType": "shop",
+      "mapZone": "PHARLOOM_BAY",
+      "zoneZh": "纺络湾",
+      "scene": "Bay_Shop",
+      "detailTitle": "纺络湾商店（斯葵）购买",
+      "detailNote": "在纺络湾商贩斯葵处购买（v1.1 纺络湾）",
+      "check": {
+        "type": "pd_bool",
+        "field": "PurchasedBaySimpleKey"
+      }
+    },
+    {
+      "id": "flea_world_01",
+      "category": "lost_flea",
+      "sourceType": "world",
+      "mapZone": "PATH_OF_BONE",
+      "zoneZh": "髓骨洞窟",
+      "scene": "Bone_06",
+      "detailTitle": "髓骨洞窟迷途跳蚤",
+      "detailNote": "髓骨洞窟探索解救（对应跳蚤线索：骨髓地基片区）",
+      "check": {
+        "type": "pd_bool",
+        "field": "SavedFlea_Bone_06"
+      }
+    },
+    {
+      "id": "flea_world_02",
+      "category": "lost_flea",
+      "sourceType": "world",
+      "mapZone": "DOCKS",
+      "zoneZh": "深坞",
+      "scene": "Dock_16",
+      "detailTitle": "深坞迷途跳蚤（东侧）",
+      "detailNote": "深坞探索解救（对应跳蚤线索：骨髓地基片区）",
+      "check": {
+        "type": "pd_bool",
+        "field": "SavedFlea_Dock_16"
+      }
+    },
+    {
+      "id": "flea_world_03",
+      "category": "lost_flea",
+      "sourceType": "world",
+      "mapZone": "DOCKS",
+      "zoneZh": "深坞",
+      "scene": "Bone_East_05",
+      "detailTitle": "深坞迷途跳蚤（西侧）",
+      "detailNote": "深坞探索解救（对应跳蚤线索：骨髓地基片区）",
+      "check": {
+        "type": "pd_bool",
+        "field": "SavedFlea_Bone_East_05"
+      }
+    },
+    {
+      "id": "flea_world_04",
+      "category": "lost_flea",
+      "sourceType": "world",
+      "mapZone": "DOCKS",
+      "zoneZh": "深坞",
+      "scene": "Dock_03d",
+      "detailTitle": "深坞迷途跳蚤（下层）",
+      "detailNote": "深坞探索解救（对应跳蚤线索：骨髓地基片区）",
+      "check": {
+        "type": "pd_bool",
+        "field": "SavedFlea_Dock_03d"
+      }
+    },
+    {
+      "id": "flea_world_05",
+      "category": "lost_flea",
+      "sourceType": "world",
+      "mapZone": "WILDS",
+      "zoneZh": "远野",
+      "scene": "Bone_East_17b",
+      "detailTitle": "远野迷途跳蚤（野外）",
+      "detailNote": "远野探索解救（对应跳蚤线索：骨髓地基片区）",
+      "check": {
+        "type": "pd_bool",
+        "field": "SavedFlea_Bone_East_17b"
+      }
+    },
+    {
+      "id": "flea_world_06",
+      "category": "lost_flea",
+      "sourceType": "world",
+      "mapZone": "WILDS",
+      "zoneZh": "远野",
+      "scene": "Bone_East_10_Church",
+      "detailTitle": "远野礼拜堂附近迷途跳蚤",
+      "detailNote": "远野探索解救（对应跳蚤线索：骨髓地基片区）",
+      "check": {
+        "type": "pd_bool",
+        "field": "SavedFlea_Bone_East_10_Church"
+      }
+    },
+    {
+      "id": "flea_world_07",
+      "category": "lost_flea",
+      "sourceType": "world",
+      "mapZone": "HUNTERS_NEST",
+      "zoneZh": "猎者小径",
+      "scene": "Ant_03",
+      "detailTitle": "猎者小径迷途跳蚤",
+      "detailNote": "猎者小径探索解救（对应跳蚤线索：骨髓地基片区）",
+      "check": {
+        "type": "pd_bool",
+        "field": "SavedFlea_Ant_03"
+      }
+    },
+    {
+      "id": "flea_world_08",
+      "category": "lost_flea",
+      "sourceType": "world",
+      "mapZone": "CRAWLSPACE",
+      "zoneZh": "沙噬虫道",
+      "scene": "Crawl_06",
+      "detailTitle": "沙噬虫道迷途跳蚤",
+      "detailNote": "沙噬虫道探索解救（对应跳蚤线索：骨髓地基片区）",
+      "check": {
+        "type": "pd_bool",
+        "field": "SavedFlea_Crawl_06"
+      }
+    },
+    {
+      "id": "flea_world_09",
+      "category": "lost_flea",
+      "sourceType": "world",
+      "mapZone": "BELLTOWN",
+      "zoneZh": "钟心镇",
+      "scene": "Belltown_04",
+      "detailTitle": "钟心镇迷途跳蚤",
+      "detailNote": "钟心镇探索解救（对应跳蚤线索：中部片区）",
+      "check": {
+        "type": "pd_bool",
+        "field": "SavedFlea_Belltown_04"
+      }
+    },
+    {
+      "id": "flea_world_10",
+      "category": "lost_flea",
+      "sourceType": "world",
+      "mapZone": "GREYMOOR",
+      "zoneZh": "灰沼",
+      "scene": "Greymoor_15b",
+      "detailTitle": "灰沼迷途跳蚤（西侧）",
+      "detailNote": "灰沼探索解救（对应跳蚤线索：中部片区）",
+      "check": {
+        "type": "pd_bool",
+        "field": "SavedFlea_Greymoor_15b"
+      }
+    },
+    {
+      "id": "flea_world_11",
+      "category": "lost_flea",
+      "sourceType": "world",
+      "mapZone": "GREYMOOR",
+      "zoneZh": "灰沼",
+      "scene": "Greymoor_06",
+      "detailTitle": "灰沼迷途跳蚤（高塔区）",
+      "detailNote": "灰沼探索解救（对应跳蚤线索：中部片区）",
+      "check": {
+        "type": "pd_bool",
+        "field": "SavedFlea_Greymoor_06"
+      }
+    },
+    {
+      "id": "flea_world_12",
+      "category": "lost_flea",
+      "sourceType": "world",
+      "mapZone": "SHELLWOOD_THICKET",
+      "zoneZh": "壳木林",
+      "scene": "Shellwood_03",
+      "detailTitle": "壳木林迷途跳蚤",
+      "detailNote": "壳木林探索解救（对应跳蚤线索：中部片区）",
+      "check": {
+        "type": "pd_bool",
+        "field": "SavedFlea_Shellwood_03"
+      }
+    },
+    {
+      "id": "flea_world_13",
+      "category": "lost_flea",
+      "sourceType": "world",
+      "mapZone": "JUDGE_STEPS",
+      "zoneZh": "风蚀长阶",
+      "scene": "Coral_35",
+      "detailTitle": "风蚀长阶迷途跳蚤",
+      "detailNote": "风蚀长阶探索解救（对应跳蚤线索：风蚀荒地片区）",
+      "check": {
+        "type": "pd_bool",
+        "field": "SavedFlea_Coral_35"
+      }
+    },
+    {
+      "id": "flea_world_14",
+      "category": "lost_flea",
+      "sourceType": "world",
+      "mapZone": "RED_CORAL_GORGE",
+      "zoneZh": "卡拉卡沙川",
+      "scene": "Coral_24",
+      "detailTitle": "卡拉卡沙川迷途跳蚤",
+      "detailNote": "卡拉卡沙川探索解救（对应跳蚤线索：风蚀荒地片区）",
+      "check": {
+        "type": "pd_bool",
+        "field": "SavedFlea_Coral_24"
+      }
+    },
+    {
+      "id": "flea_world_15",
+      "category": "lost_flea",
+      "sourceType": "world",
+      "mapZone": "UNDERSTORE",
+      "zoneZh": "圣堡工厂",
+      "scene": "Under_23",
+      "detailTitle": "圣堡工厂迷途跳蚤（上层）",
+      "detailNote": "圣堡工厂探索解救（对应跳蚤线索：圣堡片区）",
+      "check": {
+        "type": "pd_bool",
+        "field": "SavedFlea_Under_23"
+      }
+    },
+    {
+      "id": "flea_world_16",
+      "category": "lost_flea",
+      "sourceType": "world",
+      "mapZone": "UNDERSTORE",
+      "zoneZh": "圣堡工厂",
+      "scene": "Under_21",
+      "detailTitle": "圣堡工厂迷途跳蚤（通道）",
+      "detailNote": "圣堡工厂探索解救（对应跳蚤线索：圣堡片区）",
+      "check": {
+        "type": "pd_bool",
+        "field": "SavedFlea_Under_21"
+      }
+    },
+    {
+      "id": "flea_world_17",
+      "category": "lost_flea",
+      "sourceType": "world",
+      "mapZone": "CITY_OF_SONG",
+      "zoneZh": "圣堡",
+      "scene": "Song_14",
+      "detailTitle": "圣堡迷途跳蚤（中枢）",
+      "detailNote": "圣堡探索解救（对应跳蚤线索：圣堡片区）",
+      "check": {
+        "type": "pd_bool",
+        "field": "SavedFlea_Song_14"
+      }
+    },
+    {
+      "id": "flea_world_18",
+      "category": "lost_flea",
+      "sourceType": "world",
+      "mapZone": "CITY_OF_SONG",
+      "zoneZh": "圣堡",
+      "scene": "Song_11",
+      "detailTitle": "圣堡迷途跳蚤（高廊）",
+      "detailNote": "圣堡探索解救（对应跳蚤线索：圣堡片区）",
+      "check": {
+        "type": "pd_bool",
+        "field": "SavedFlea_Song_11"
+      }
+    },
+    {
+      "id": "flea_world_19",
+      "category": "lost_flea",
+      "sourceType": "world",
+      "mapZone": "LIBRARY",
+      "zoneZh": "低语书库",
+      "scene": "Library_09",
+      "detailTitle": "低语书库迷途跳蚤（深处）",
+      "detailNote": "低语书库探索解救（对应跳蚤线索：圣堡片区）",
+      "check": {
+        "type": "pd_bool",
+        "field": "SavedFlea_Library_09"
+      }
+    },
+    {
+      "id": "flea_world_20",
+      "category": "lost_flea",
+      "sourceType": "world",
+      "mapZone": "LIBRARY",
+      "zoneZh": "低语书库",
+      "scene": "Library_01",
+      "detailTitle": "低语书库迷途跳蚤（入口区）",
+      "detailNote": "低语书库探索解救（对应跳蚤线索：圣堡片区）",
+      "check": {
+        "type": "pd_bool",
+        "field": "SavedFlea_Library_01"
+      }
+    },
+    {
+      "id": "flea_world_21",
+      "category": "lost_flea",
+      "sourceType": "world",
+      "mapZone": "THE_SLAB",
+      "zoneZh": "罪石牢狱",
+      "scene": "Slab_Cell",
+      "detailTitle": "罪石牢狱牢房迷途跳蚤",
+      "detailNote": "罪石牢狱探索解救（对应跳蚤线索：雪峰片区）",
+      "check": {
+        "type": "pd_bool",
+        "field": "SavedFlea_Slab_Cell"
+      }
+    },
+    {
+      "id": "flea_world_22",
+      "category": "lost_flea",
+      "sourceType": "world",
+      "mapZone": "THE_SLAB",
+      "zoneZh": "罪石牢狱",
+      "scene": "Slab_06",
+      "detailTitle": "罪石牢狱走廊迷途跳蚤",
+      "detailNote": "罪石牢狱探索解救（对应跳蚤线索：雪峰片区）",
+      "check": {
+        "type": "pd_bool",
+        "field": "SavedFlea_Slab_06"
+      }
+    },
+    {
+      "id": "flea_world_23",
+      "category": "lost_flea",
+      "sourceType": "world",
+      "mapZone": "PEAK",
+      "zoneZh": "雪灵山",
+      "scene": "Peak_05c",
+      "detailTitle": "雪灵山迷途跳蚤",
+      "detailNote": "雪灵山探索解救（对应跳蚤线索：雪峰片区）",
+      "check": {
+        "type": "pd_bool",
+        "field": "SavedFlea_Peak_05c"
+      }
+    },
+    {
+      "id": "flea_world_24",
+      "category": "lost_flea",
+      "sourceType": "world",
+      "mapZone": "DUSTPENS",
+      "zoneZh": "罪途",
+      "scene": "Dust_12",
+      "detailTitle": "罪途迷途跳蚤",
+      "detailNote": "罪途探索解救（对应跳蚤线索：泥沼片区）",
+      "check": {
+        "type": "pd_bool",
+        "field": "SavedFlea_Dust_12"
+      }
+    },
+    {
+      "id": "flea_world_25",
+      "category": "lost_flea",
+      "sourceType": "world",
+      "mapZone": "SWAMP",
+      "zoneZh": "腐汁泽",
+      "scene": "Dust_09",
+      "detailTitle": "腐汁泽迷途跳蚤（罪途接壤）",
+      "detailNote": "腐汁泽探索解救（对应跳蚤线索：泥沼片区）",
+      "check": {
+        "type": "pd_bool",
+        "field": "SavedFlea_Dust_09"
+      }
+    },
+    {
+      "id": "flea_world_26",
+      "category": "lost_flea",
+      "sourceType": "world",
+      "mapZone": "SWAMP",
+      "zoneZh": "腐汁泽",
+      "scene": "Shadow_10",
+      "detailTitle": "腐汁泽迷途跳蚤（暗影区）",
+      "detailNote": "腐汁泽探索解救（对应跳蚤线索：泥沼片区）",
+      "check": {
+        "type": "pd_bool",
+        "field": "SavedFlea_Shadow_10"
+      }
+    },
+    {
+      "id": "flea_world_27",
+      "category": "lost_flea",
+      "sourceType": "world",
+      "mapZone": "SWAMP",
+      "zoneZh": "腐汁泽",
+      "scene": "Shadow_28",
+      "detailTitle": "腐汁泽迷途跳蚤（深沼）",
+      "detailNote": "腐汁泽探索解救（对应跳蚤线索：泥沼片区）",
+      "check": {
+        "type": "pd_bool",
+        "field": "SavedFlea_Shadow_28"
+      }
+    },
+    {
+      "id": "flea_special_01",
+      "category": "lost_flea",
+      "sourceType": "quest_npc",
+      "mapZone": "GREYMOOR",
+      "zoneZh": "灰沼",
+      "scene": "Greymoor_24",
+      "detailTitle": "特殊跳蚤：克拉特",
+      "detailNote": "在灰沼解救旅团成员「克拉特」，归队后可在旅团泡温泉",
+      "check": {
+        "type": "pd_bool",
+        "field": "CaravanLechSaved"
+      }
+    },
+    {
+      "id": "flea_special_02",
+      "category": "lost_flea",
+      "sourceType": "quest_npc",
+      "mapZone": "AQUEDUCT",
+      "zoneZh": "腐殖渠",
+      "scene": "Bellway_Aqueduct",
+      "detailTitle": "特殊跳蚤：沃葛",
+      "detailNote": "在腐殖渠结识跳蚤猎手「沃葛」，归队后可购买各片区跳蚤线索",
+      "check": {
+        "type": "pd_bool",
+        "field": "MetTroupeHunterWild"
+      }
+    },
+    {
+      "id": "flea_special_03",
+      "category": "lost_flea",
+      "sourceType": "quest_npc",
+      "mapZone": "ARBORIUM",
+      "zoneZh": "忆廊",
+      "scene": "Arborium_08",
+      "detailTitle": "特殊跳蚤：巨蚤",
+      "detailNote": "在忆廊击败并驯服「巨蚤」使其归队",
+      "check": {
+        "type": "pd_bool",
+        "field": "tamedGiantFlea"
+      }
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>空洞骑士：丝之歌 · 本地存档全材料统计与补漏分析器</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+  <link rel="stylesheet" href="/static/styles-panels.css" />
+</head>
+<body>
+  <div id="dropOverlay" class="drop-overlay hidden" aria-hidden="true">
+    <div class="drop-overlay-card">
+      <div class="drop-icon">⬇</div>
+      <div class="drop-title">松开鼠标即可只读解析存档</div>
+      <div class="drop-sub">支持 user1~4.dat、恢复点 .dat 或明文 JSON（仅内存读取，绝不修改原文件）</div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+  <input id="fileInput" type="file" accept=".dat,.json,.bak*" class="hidden" />
+
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-sigil" aria-hidden="true">
+          <svg viewBox="0 0 36 36" width="30" height="30" fill="none">
+            <path d="M18 3C13.5 10.5 10 17 11.5 25.5C12.8 30.8 15.3 33 18 33C20.7 33 23.2 30.8 24.5 25.5C26 17 22.5 10.5 18 3Z" stroke="#e44d5e" stroke-width="1.8" fill="rgba(228,77,94,0.14)"/>
+            <path d="M18 6V12" stroke="#d9b26f" stroke-width="1.5" stroke-linecap="round"/>
+            <circle cx="15" cy="20" r="1.5" fill="#f1eadf"/>
+            <circle cx="21" cy="20" r="1.5" fill="#f1eadf"/>
+          </svg>
+        </div>
+        <div>
+          <h1 class="brand-title">丝之歌 · 存档补漏分析器</h1>
+          <div class="brand-meta">
+            <span class="readonly-pill" title="采用 Windows 共享只读句柄一次性读入内存，绝不修改或锁定存档">● 纯只读安全读取</span>
+            <span id="saveDirLabel" class="save-dir-label">正在检测本机存档目录…</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="topbar-controls">
+        <div class="spoiler-switch" role="group" aria-label="防剧透模式切换">
+          <button id="btnModeConcise" class="seg-btn active" type="button" title="仅显示中文区域、漏拿数与来源类型，不剧透具体房间/商店/任务名">🛡 简洁模式</button>
+          <button id="btnModeDetail" class="seg-btn" type="button" title="展开每个漏拿点位的具体房间名、商店名或任务名">🔍 详细排查</button>
+        </div>
+
+        <label class="watch-toggle" title="每 2.5 秒轻量检查存档修改时间，坐长椅存盘后自动更新">
+          <input id="toggleWatch" type="checkbox" checked />
+          <span>自动监听</span>
+        </label>
+
+        <button id="btnRefresh" class="action-btn" type="button" title="立即重新读取当前存档">↻ 刷新</button>
+        <button id="btnUpload" class="action-btn secondary" type="button" title="或直接将 .dat 文件拖到页面任意位置">📂 导入 .dat</button>
+      </div>
+    </header>
+
+    <section class="slots-section" aria-label="存档槽位切换">
+      <div id="slotsGrid" class="slots-grid"></div>
+      <div id="uploadedBanner" class="uploaded-banner hidden">
+        <span id="uploadedFileName"></span>
+        <button id="btnBackToLocal" class="link-btn" type="button">返回本机存档槽</button>
+      </div>
+    </section>
+
+    <nav id="tabsBar" class="tabs-bar" role="tablist" aria-label="分析视图切换">
+      <button class="tab-btn active" role="tab" data-tab="overview">总览</button>
+      <button class="tab-btn" role="tab" data-tab="memory_locket">忆境纪念盒 <span class="tab-badge" data-badge="memory_locket"></span></button>
+      <button class="tab-btn" role="tab" data-tab="mask_shard">面具碎片 <span class="tab-badge" data-badge="mask_shard"></span></button>
+      <button class="tab-btn" role="tab" data-tab="spool_fragment">灵丝轴碎片 <span class="tab-badge" data-badge="spool_fragment"></span></button>
+      <button class="tab-btn" role="tab" data-tab="craftmetal">制造金属 <span class="tab-badge" data-badge="craftmetal"></span></button>
+      <button class="tab-btn" role="tab" data-tab="lost_flea">迷途跳蚤 <span class="tab-badge" data-badge="lost_flea"></span></button>
+      <button class="tab-btn" role="tab" data-tab="region_sweep">按区域扫图 <span class="tab-badge" data-badge="region_sweep"></span></button>
+    </nav>
+
+    <main id="tabContent" class="tab-content">
+      <div class="empty-state">正在读取本机丝之歌存档…</div>
+    </main>
+
+    <footer class="app-footer">
+      <span id="footerMeta">点位配置来自 data/collectibles.json</span>
+      <span id="footerStatus">提示：可直接拖拽任意 .dat 存档到页面进行只读分析</span>
+    </footer>
+  </div>
+
+  <script src="/static/render-overview.js"></script>
+  <script src="/static/render-category.js"></script>
+  <script src="/static/render-sweep.js"></script>
+  <script src="/static/app.js"></script>
+</body>
+</html>
