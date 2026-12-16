@@ -616,14 +616,32 @@
       "scene": "Room_Forge",
       "persistentId": "dock_sealed_gate",
       "zhName": "深坞熔炉封印门",
-      "zoneZh": "深坞"
+      "zoneZh": "深坞",
+      "check": {
+        "type": "any",
+        "conditions": [
+          {
+            "type": "pd_bool",
+            "field": "openedSongGateDocks"
+          },
+          {
+            "type": "scene_bool",
+            "scene": "Room_Forge",
+            "id": "dock_sealed_gate"
+          }
+        ]
+      }
     },
     {
       "id": "door_dust",
       "scene": "Dust_02",
-      "persistentId": "Prince Cell Door",
+      "persistentId": "UnlockedDustCage",
       "zhName": "罪途绿王子牢门",
-      "zoneZh": "罪途"
+      "zoneZh": "罪途",
+      "check": {
+        "type": "pd_bool",
+        "field": "UnlockedDustCage"
+      }
     },
     {
       "id": "door_hang",

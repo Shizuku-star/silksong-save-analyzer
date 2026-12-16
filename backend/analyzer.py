@@ -207,7 +207,10 @@ class SaveAnalyzer:
         door_breakdown: List[Dict[str, Any]] = []
         key_used_total = 0
         for door in cfg.get("simpleKeyDoors", []):
-            opened = bool(pbools.get((door["scene"], door["persistentId"]), False))
+            if "check" in door:
+                opened = self._eval_check(door["check"], pd, pbools, quests, tools)
+            else:
+                opened = bool(pbools.get((door["scene"], door["persistentId"]), False))
             if opened:
                 key_used_total += 1
             door_breakdown.append({
